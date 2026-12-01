@@ -1,7 +1,85 @@
 {
- "generated_at": "2026-11-29 21:51",
+ "generated_at": "2026-12-01 04:48",
  "model": "claude-opus-5-5",
  "items": [
+  {
+   "key": "독일|브렌트|2026-11-01",
+   "country": "국제",
+   "indicator": "브렌트",
+   "date": "2026-11-01",
+   "release_date": null,
+   "value": 95.04,
+   "prev": 124.83,
+   "diff": -23.8645,
+   "unit": "%",
+   "basis": "prev",
+   "provider": "구글 뉴스",
+   "checked_at": "2026-12-01",
+   "articles": [
+    {
+     "title": "Brent Crude Falls Below $90 for First Time Since August",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVHpRVnZiMHNiRlNlaW1wWFJWOWN3elpyZXlVSjNtcHBnVmtjU3JqUGRsdEFGeVFqVkVKLWZhYXF6TDViZDEtcWhUZUkwWE1RME9BQ3RMd0xsRTlYaHRCS2V1cXpxcjRDbl85d3FiXzg5elFKRk5pdm5lRTdjd3lKNlZIcTdFRjdGUG9OcUdORkh5anBhSG9pQnB5clF1WjM3SXFwQVAza1M1ejJhZ2Nv0gG0AUFVX3lxTFB2dDJ2VHZ5LTVibDh6ZFFMQ0F0Y0RjM21TMzFsU0w5RDJJaGgxUmczeVR3RWFmZEZjaTdXbWNKb2pWM05uU2l2ektUeHo0VHBiOGllZ0ZfSlBSRGV2ZUNDNTdLVWhVUXlSWmxyT2J5UnU3T3l0elFkdHpuUWY4NnN1SnJWdE9Ta3NYYjZsR0RIMlItaWhWV3hmV2tkTXFBc0ZSeXhZYVluZ3VURFRXMzgzZHpCYw?oc=5",
+     "source": "Crude Oil Prices Today | OilPrice.com",
+     "published": "2026-11-10"
+    },
+    {
+     "title": "Oil drops 7% as Iran signals openness to peace talks",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPeHdxcnVlWmx5T1pjbDZQS19XeXlYTW1xZmNONnJQWHk4YU1EQTRzZFZQVEJxYjd6WEJTN2pfZC10ZGlzXzVURVdHZkg1RjZGY2tjN0ZVRjNRc0p4UmQ1c2F6MUt4eEpHSml6Z3Q4WHpqV094aEo0dTlVbk00OGFBazlmdGhsWGdtckFHQjlBTVU5Q0FRR3hxUnVmcVpPeGZsTHBlWmhTdw?oc=5",
+     "source": "Reuters",
+     "published": "2026-11-02"
+    },
+    {
+     "title": "Oil prices drop below $100 as midterms fuel hope for an end to the Iran war",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPSGJKNnFMbzBpa0NfandzTGhDY0N4ZHZZMjBRbkRkbGJiUWZyeUR6aXo1b3FRSVhCVDZjdzY3N1BLQkw1VGtHZVBBYjJ6NEVHS1A4cUluRkt3eFJuNkxoeDVvY2s1R3NvY2FlNXRkZTdfblhMM09FaGNpOVh1cnljczg3bnhvZw?oc=5",
+     "source": "NBC News",
+     "published": "2026-11-04"
+    }
+   ],
+   "ai": true,
+   "status": "linked",
+   "summary": "같은 달에 브렌트유가 90달러 아래로 내려갔다는 보도와 이란 평화 협상 관련 소식이 함께 나왔어요.",
+   "reason": "기준 달 안에 나온 [10]은 브렌트유 하락을 직접 다루고, [11]·[6]은 같은 달 초 유가가 크게 내린 것을 보도해 지표 하락과 맞으며, 미국 원유(WTI) 기사 [0]과 유가 상승·전망 기사는 뺐어요.",
+   "ai_status": "linked"
+  },
+  {
+   "key": "미국|WTI|2026-11-01",
+   "country": "국제",
+   "indicator": "WTI",
+   "date": "2026-11-01",
+   "release_date": null,
+   "value": 90.43,
+   "prev": 101.38,
+   "diff": -10.8009,
+   "unit": "%",
+   "basis": "prev",
+   "provider": "구글 뉴스",
+   "checked_at": "2026-12-01",
+   "articles": [
+    {
+     "title": "U.S. crude oil posts biggest monthly loss since March 2020",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1Ed0lSVFh4Q21ZQ2xQVW5KWkdYcGVPaFNCSkdySWRHZk04SGNJY1V2VFhOMjh3LXVZREJmQjNZRVh4ZnZDd0w1OEpnUVkwUnNMaG8yS082THpWSjZEcm00Mk5WU3lDaUV0YUxhVlVZZVZHY0Q4aWk0M3d0Y9IBgAFBVV95cUxNYnFuOUJRYmQ0SWYyc0NydlN6S0NsUGt1ZmVoNUdOc2FtQzRzSWFfYjM1SDc2cTk2U2tFUC0yYi1HTm5IUnB3YWoyUDlzdGNfVGZnWGJIRXRUUW9RM1hJdkxza3M4bEdESnlGdzM5eS01anJRVWdqMWROZTdIUU9TZA?oc=5",
+     "source": "CNBC",
+     "published": "2026-11-30"
+    },
+    {
+     "title": "WTI Crude Sinks More Than 5% as Global Oil Glut Fears Grow",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSnYxaFp3anpBb2EzVFI1VTktenhoZGFKQ3pCVWhibVo0bkpxV0c0dVZGQ0podFVCYTBCTzFfRVZBY1JpTXhfTkNIeXdydzNyeDJwT2ZhTFljLTRqb3VqcmFhQlVXUUduY25vUFFNaVlHRUhiWTR0dUctbnFXdUJJZGFOdTlkVnJOR2lnOURzTHc2bS1UZ3Y1bzc5NFRSM29mTGdaanRfTUrSAa4BQVVfeXFMT1JWVzNDZXhUSTA3c1lxMkRlcWdTNlhoaGxMR0J1eDVkYlgycnFEZm1UbnU1VEpUdnNzamVxWmh2SmczMlZfV1R5QjBLWUhjN3p6ZGU1RmdhNGpKdHBPTlVCRVFJbkNiekxHQWF3Qi1yaXhFNHd1cW9KcUNiamRXVUdTY1c0NlZEaG5tTkVGQUtUUld0bjlQUlUzSEJzWGxZVkJWR1dRS3oxTDdULW5R?oc=5",
+     "source": "Crude Oil Prices Today | OilPrice.com",
+     "published": "2026-11-20"
+    },
+    {
+     "title": "Oil Prices Fall as Democrats Seize Control of U.S. Congress and Uncertainty Grows Over Iran Conflict – WTI Below $95, Brent Near $102",
+     "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQRFFGa2M5MXYxbGVzVkJ5VjJzcmNRMzQ4TS1PZm5Ia2tJUFoyRjZuUXJ3Wkd2akMtZzNTbkpkdndQRjl0R1R5WDIyNzhRODVzQ3JKenNSWjhlTmhVaktteDV3QmhaLTBDRHBXbEpPNENiYjk1bDViSDVMakd6eFRrTUM1MjNvRDJvdUFGT0FuMldmWFJ1WGNZOUU5RVR2NTRDWlVHVTFRRVM5SEg0WTJWVllGSDNOMFhRYUcxTktmUXBpamQwSng4RzJ6RGhIRG5oYkVtTlpncDRVWi1OUlZ2OXdPcENmc2g4MGpUb0VYTQ?oc=5",
+     "source": "EnergyNow.com",
+     "published": "2026-11-04"
+    }
+   ],
+   "ai": true,
+   "status": "linked",
+   "summary": "11월 WTI 평균값이 내려간 같은 시기에 공급 과잉 우려와 미국 원유 가격이 한 달 새 크게 내렸다는 보도가 함께 나왔어요.",
+   "reason": "세 기사 모두 기준 기간인 11월 안에 나왔고, WTI(미국 원유)의 월간 최대 낙폭, 5%가 넘는 급락, 95달러 아래로 떨어진 하락을 직접 다뤄서 이번 지표 하락과 잘 맞습니다. 다만 [4]는 6월 이후 첫 월간 하락이라고 해 [0]의 최대 낙폭 표현과 어긋나고 Brent 중심일 수 있어 뺐고, [2]와 [10]은 상승 기사, [7]과 [11]은 관련이 없는 기사라 뺐습니다.",
+   "ai_status": "linked"
+  },
   {
    "key": "미국|실질GDP 성장률|2026-07-01",
    "country": "미국",
@@ -38,76 +116,6 @@
    "status": "linked",
    "summary": "발표일에 미국 3분기 경제가 3.4% 성장해 예상보다 빨랐다는 보도가 함께 나왔어요.",
    "reason": "세 기사 모두 발표일(2026-10-29)에 나왔고, 제목에서 미국 3분기 실질GDP 3.4% 성장을 직접 언급해 지표 값(3.4)과 기준 기간(7월이 속한 3분기)이 일치합니다.",
-   "ai_status": "linked"
-  },
-  {
-   "key": "독일|브렌트|2026-10-01",
-   "country": "국제",
-   "indicator": "브렌트",
-   "date": "2026-10-01",
-   "release_date": null,
-   "value": 124.83,
-   "prev": 114.08,
-   "diff": 9.4232,
-   "unit": "%",
-   "provider": "구글 뉴스",
-   "checked_at": "2026-11-24",
-   "articles": [
-    {
-     "title": "Brent crude oil tops $116, a six-month high, as tensions swell in the Middle East",
-     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNSVBHUDhjeG5sQkpOblUzQm9hSTdWRkduWHJwNXdibUgyM1FHNEtJeFpnWEVQclk1czRKV2hLbHNGS2FYem5sRzJ0N0sxakctZld4QmN4UnozQ2h3ZGFBcE1NZDdESDVRTkVQSTRVMUdxbUtHTnk2anV6Z3h4cmtmOU5COXTSAYoBQVVfeXFMT1RHRzc0UlM1VlFlakxiSU51Mk9FTXNoYndtX2tpb3RNQVNRQ1J5dGs2YnFYQUFxa0I3UUV4OHNkZFBRTVhGcjJ2SWpuQldna1VuM2VqQngyMHJXTW1YWXlPbUY4UE9CZklMbFdwQzdiMGlhS0xteVoydTEwNGlKdzhDSFRKQnZiNXJR?oc=5",
-     "source": "CNBC",
-     "published": "2026-10-23"
-    },
-    {
-     "title": "Global Oil Price Hits $116 a Barrel, Highest Since April",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxONjZmQ1hOTHp4RFVzdWVRRWdzYnFPeEExcnNLS3J3RlRlc3A1OVprRXoxck1hUy1iejdTSGtucjFVSFFSQzFSelg3ZjFmRzNPSDlMdU1OX3F1YUJmZVBjNnY2Ykx3LTV4Q2VBZHRkQmJqcTRubnpqSTFKa1V5b24walJCTC1nT2ZfQ1hJalg4aHo?oc=5",
-     "source": "The New York Times",
-     "published": "2026-10-23"
-    },
-    {
-     "title": "Brent Hits $114 as Houthi Attacks Threaten Saudi Energy Infrastructure",
-     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNVXp4ZEdPLTA3dlp1dndrT0JRWGF6UlRQaXAybzkwZl9iQVc1SHlXQzllV2FuaHhEUVotUEVpcU9ZNnJjMlBMRFFMMnlkeUhlT0FQVHE0Rms5bWhOb1BpYWdwTDgyblNYZ01YZ2tmWmFzUC05aDV4dW1pUXdiTFhfSjV2RW8zSzVnM0Myd2FTX0l3bTQ4bXdpWjBNODlyWm5wLTRfU0VnNXdIRk5jVnRBaGtBazUxUVd2enNxeVl5WFJ1cVXSAcgBQVVfeXFMT1BKTTBwRTFqOXJSbEZ3UTZVT3dkanlreS1FeXpKOHZVZXptZG0tR2tYdEpZVTY4RDdLbDlfXzRBLUNxeG41T2lLUGVlTVVzMGxWY29MNzFsZk9aa3A0eE05TENDQ05uNGZVc25VdE1QN2JRZXpiZmdqa3l1UVk3T2htaURPSVgxdENrN2pTa1kwS05pZG5SaGxoby12S18yaGo2aHZHdHRGLXI1dFhsem5QcXVsMzBTazdjZXFMRndWbEVXdHM2bTQ?oc=5",
-     "source": "Crude Oil Prices Today | OilPrice.com",
-     "published": "2026-10-23"
-    }
-   ],
-   "ai": true,
-   "status": "linked",
-   "summary": "같은 시기에 중동 긴장이 커지면서 브렌트유가 배럴당 116달러를 넘어 6개월 만에 가장 높아졌다는 보도가 나왔어요.",
-   "reason": "기준 달(2026-10) 안에 나온 세 기사가 브렌트유 또는 국제유가가 114~116달러로 올라 수개월 만에 최고를 찍었다고 직접 다뤄서 평균값 상승과 잘 맞아요. 하락 기사([0], [9])와 일반 해설 기사([7], [8])는 뺐어요.",
-   "ai_status": "linked"
-  },
-  {
-   "key": "미국|WTI|2026-10-01",
-   "country": "국제",
-   "indicator": "WTI",
-   "date": "2026-10-01",
-   "release_date": null,
-   "value": 101.38,
-   "prev": 97.31,
-   "diff": 4.1825,
-   "unit": "%",
-   "provider": "구글 뉴스",
-   "checked_at": "2026-11-24",
-   "articles": [
-    {
-     "title": "WTI Crude Oil futures rise as Gulf tensions support prices.",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNSk1WUGFoQ05xRDZnemJOMWFpd0dmY0tOdE5ZZ0RCMHNQZ3JhR1dEY2VnNndUeE1kUk1SZEx6NlY1c2RlRWpmTy1oUWZOeVg5aENNZmV2VnZLUmEtM29jc1pXcllsM3NRRHI5UVI2U2Jka2hlM3pvQXJrWk1kcUVFYVRlaWlEN2pEMzVOdFIwRk9ZbUY1VkoxNjN2aG01M0JGQ2lsdGxBNmREZzhMUjhrcg?oc=5",
-     "source": "CME Group",
-     "published": "2026-10-13"
-    },
-    {
-     "title": "WTI Outpaces Brent as U.S. Crude Draw Ignites Fresh Buying",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNUWJwTVY4OXFvOEthai1sbzhKanQ4SGR1dGFLMTRLQjRPR3BIV0lMVEpwb2pxd0VWVmtZWHRRYVVINWk0MDRmbG5EQ0NXaTNRMFF2bXZya1EtNUhXTmxJdFdJd0Rra3FoOUFOZ2RjODFHcTdZUzF4YjJpUGJQNzhmWENDTE40anRrS0NqNUZZTUdONm8zZldvT3VnNDBvOXJNOFlDa0JCMNIBrAFBVV95cUxPbXZYNms5REZOcWlEZENnQnhKSHpIdTJLVU81UWlTMWMtd1p5WmZnX2pyMGJWN2loSV9VVklXMnJZanY4MEpRTzhwNFJaSDQyVllXWmJPY1dpSDZfeWs2dEFLS3ZvNHFYSWtGS3ZfajhnWjI4X29YdkFLclBPSmlIZklKdTN5eVh0cExFM3BQVzlKelU5VU1wY2ZkdzlMZGNrMThrQS05R0xGMUtJ?oc=5",
-     "source": "Crude Oil Prices Today | OilPrice.com",
-     "published": "2026-10-15"
-    }
-   ],
-   "ai": true,
-   "status": "linked",
-   "summary": "10월 WTI 평균값이 올랐는데, 같은 시기에 걸프 지역 긴장과 미국 원유 재고 감소 소식이 함께 나왔어요.",
-   "reason": "기준 기간 안에 나온 [4](10-13)와 [3](10-15)은 WTI 가격이 오른 일을 직접 다뤄 월평균 상승 방향과 맞고, Brent만 다룬 기사([9])와 WTI 하락 기사([10], [0], [11]), 일반 정보·과거 사례 기사는 고르지 않았어요.",
    "ai_status": "linked"
   },
   {

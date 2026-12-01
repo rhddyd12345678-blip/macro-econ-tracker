@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T21:51:08",
+  "generated_at": "2026-12-01T04:48:05",
   "indicators": [
     {
       "country": "미국",
@@ -15274,6 +15274,38 @@
       "value": 3.25,
       "release_date": "2026-11-26",
       "freq": "수시"
+    },
+    {
+      "date": "2026-11-01",
+      "country": "미국",
+      "indicator": "WTI",
+      "value": 90.43,
+      "release_date": null,
+      "freq": "월간"
+    },
+    {
+      "date": "2026-11-01",
+      "country": "독일",
+      "indicator": "브렌트",
+      "value": 95.04,
+      "release_date": null,
+      "freq": "월간"
+    },
+    {
+      "date": "2026-11-01",
+      "country": "프랑스",
+      "indicator": "브렌트",
+      "value": 95.04,
+      "release_date": null,
+      "freq": "월간"
+    },
+    {
+      "date": "2026-11-01",
+      "country": "한국",
+      "indicator": "국채10년",
+      "value": 3.9,
+      "release_date": null,
+      "freq": "월간"
     }
   ]
 }
