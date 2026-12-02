@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T04:48:05",
+  "generated_at": "2026-12-02T12:33:33",
   "indicators": [
     {
       "country": "미국",
@@ -15304,6 +15304,78 @@
       "country": "한국",
       "indicator": "국채10년",
       "value": 3.9,
+      "release_date": null,
+      "freq": "월간"
+    },
+    {
+      "date": "2026-11-01",
+      "country": "미국",
+      "indicator": "국채10년",
+      "value": 4.97,
+      "release_date": "2026-12-01",
+      "freq": "월간"
+    },
+    {
+      "date": "2026-10-01",
+      "country": "일본",
+      "indicator": "두바이유",
+      "value": 111.1795,
+      "release_date": null,
+      "freq": "월간"
+    },
+    {
+      "date": "2026-11-01",
+      "country": "독일",
+      "indicator": "HICP 헤드라인",
+      "value": 2.7,
+      "release_date": null,
+      "freq": "월간"
+    },
+    {
+      "date": "2026-11-01",
+      "country": "독일",
+      "indicator": "HICP 근원",
+      "value": 2.3,
+      "release_date": null,
+      "freq": "월간"
+    },
+    {
+      "date": "2026-10-01",
+      "country": "독일",
+      "indicator": "실업률",
+      "value": 4.1,
+      "release_date": null,
+      "freq": "월간"
+    },
+    {
+      "date": "2026-11-01",
+      "country": "프랑스",
+      "indicator": "HICP 헤드라인",
+      "value": 3.2,
+      "release_date": null,
+      "freq": "월간"
+    },
+    {
+      "date": "2026-11-01",
+      "country": "프랑스",
+      "indicator": "HICP 근원",
+      "value": 1.7,
+      "release_date": null,
+      "freq": "월간"
+    },
+    {
+      "date": "2026-10-01",
+      "country": "프랑스",
+      "indicator": "실업률",
+      "value": 8.3,
+      "release_date": null,
+      "freq": "월간"
+    },
+    {
+      "date": "2026-10-01",
+      "country": "한국",
+      "indicator": "두바이유",
+      "value": 111.1795,
       "release_date": null,
       "freq": "월간"
     }
