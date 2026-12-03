@@ -371,6 +371,18 @@
       "indicator": "두바이유",
       "date": "2026-10-01",
       "added_date": "2026-12-02"
+    },
+    {
+      "country": "한국",
+      "indicator": "CPI 헤드라인",
+      "date": "2026-11-01",
+      "added_date": "2026-12-03"
+    },
+    {
+      "country": "한국",
+      "indicator": "CPI 근원",
+      "date": "2026-11-01",
+      "added_date": "2026-12-03"
     }
   ]
 }

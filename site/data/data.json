@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T12:33:33",
+  "generated_at": "2026-12-03T16:42:08",
   "indicators": [
     {
       "country": "미국",
@@ -15377,6 +15377,22 @@
       "indicator": "두바이유",
       "value": 111.1795,
       "release_date": null,
+      "freq": "월간"
+    },
+    {
+      "date": "2026-11-01",
+      "country": "한국",
+      "indicator": "CPI 헤드라인",
+      "value": 2.73,
+      "release_date": "2026-12-02",
+      "freq": "월간"
+    },
+    {
+      "date": "2026-11-01",
+      "country": "한국",
+      "indicator": "CPI 근원",
+      "value": 2.85,
+      "release_date": "2026-12-02",
       "freq": "월간"
     }
   ]

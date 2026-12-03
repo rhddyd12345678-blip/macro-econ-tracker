@@ -1,6 +1,86 @@
 {
- "generated_at": "2026-12-02 12:33",
+ "generated_at": "2026-12-03 16:42",
  "notes": {
+  "한국|CPI 헤드라인|2026-11-01": {
+   "country": "한국",
+   "indicator": "CPI 헤드라인",
+   "period": "2026-11-01",
+   "release_date": "2026-12-02",
+   "value": 2.73,
+   "prev": 2.82,
+   "diff": -0.09,
+   "unit": "%p",
+   "hold": false,
+   "basis": "prev",
+   "summary": "11월 소비자물가 상승률은 2.7%로 석 달째 조금씩 둔화해 7개월 만에 가장 낮았지만, 근원물가는 2.9%로 올랐다고 보도됐어요.",
+   "meaning": "물가 상승률이 0.09%p 내려 오름세가 조금 약해졌지만, 큰 변화는 아니고 여전히 목표치 2%보다 높아요. 한국은행이 최근 금리를 3.25%로 올린 상황에서, 이번 숫자는 추가 인상 압력이 약간 줄어든 신호로 읽힐 수 있어요. 다만 금리를 내릴 근거로 보기에는 아직 부족하다고 볼 수 있어요.",
+   "status": "linked",
+   "reason": "여러 기사 제목이 11월 소비자물가 2.7% 발표를 직접 다뤄 수치(2.73%)와 맞아요. 기사 날짜(12-01)가 발표일(12-02)보다 하루 빨라 날짜 기준만 확인하면 돼요.",
+   "articles": [
+    {
+     "title": "[속보]11월 소비자물가 2.7%, 7개월 만에 가장 낮아···근원물가는 2.9%로 상승",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB4U3hNekpETEFpajEzUEJHTUg3SzFZZUROelY4eVRzZHpaQTZPcmhWVGtiUHQzNzh5bkJYUVNfYjl4WnJwRTlUX3RSNkdXQnAwckVlcjJwUVlCQdIBX0FVX3lxTE9JNmpOdUhmTVozV0FBNG8zakhxZkZRVUJDQjhGX3dVOUQxUVlGMHpDZnc1UlZPRjJsNldSTVZWbVVGYzVGNnhRMTA2d2RxdXZ1WWtVMVV0Y1RYU1pMcUR3?oc=5",
+     "source": "경향신문",
+     "published": "2026-12-01"
+    },
+    {
+     "title": "11월 소비자물가 상승률 2.7%…석달째 소폭 낮아져",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1RVlNtekk1UkE3N3lSN2FnMDZqMjhHVlZwcUJQZkNjLWFzaEF5TjBra2FWemFoSFl5U1FZbDJBS0hQY0pnUlNqUmRFS2NDYmtDS0FzUEpxUHlhVDUtWW81UFRxSXB6bmE4ZE92LWt5ZWRKdw?oc=5",
+     "source": "한겨레",
+     "published": "2026-12-01"
+    },
+    {
+     "title": "11월 소비자물가 상승률 2.7%로 소폭 둔화…3개월 연속 2%대",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9ya1Q5RTY3SWc4SkpnOFJUaUdFZUtXWkZFZWpUX3czVm9mcE5Ja2w4alA2NGc5SWl3WEJFYTlKSXc3T0staGdJRHdFczI1OWtwYjltY3NQbGtZYjBkMVdGNWpSa0hhVnc?oc=5",
+     "source": "연합뉴스TV",
+     "published": "2026-12-01"
+    }
+   ],
+   "provider": "구글 뉴스(한국어)",
+   "ai": true,
+   "checked_at": "2026-12-03",
+   "ai_status": "linked"
+  },
+  "한국|CPI 근원|2026-11-01": {
+   "country": "한국",
+   "indicator": "CPI 근원",
+   "period": "2026-11-01",
+   "release_date": "2026-12-02",
+   "value": 2.85,
+   "prev": 2.78,
+   "diff": 0.07,
+   "unit": "%p",
+   "hold": false,
+   "basis": "prev",
+   "summary": "11월 소비자물가 상승률은 2.7%로 석 달째 둔화했지만, 근원물가는 2.9% 올라 3%에 가까워지면서 헤드라인 물가보다 더 높았다고 보도됐어요.",
+   "meaning": "근원물가 상승률이 2.78%에서 2.85%로 0.07%p 올랐어요. 폭은 크지 않지만, 변동이 큰 품목을 뺀 기조적인 물가가 목표치 2%보다 높은 수준에서 조금 더 올라 물가 압력이 끈질기게 남아 있다는 신호로 읽혀요. 한국은행이 11월에 금리를 올린 직후인 만큼, 금리를 빨리 내리기보다는 긴축 기조를 유지할 근거가 조금 더 생겼다고 볼 수 있어요.",
+   "status": "linked",
+   "reason": "발표일(12-02)에 나온 [4]·[7]·[9]가 11월 근원물가 상승을 직접 다뤘고, 제목의 2.9%(3% 육박)는 발표값 2.85%를 반올림한 값과 일치해요. 같은 내용인 [3]·[5]는 발표일보다 하루 앞선 날짜로 표시돼 있어 고르지 않았고, [2]·[8]·[10]·[11]은 한국은행의 12월 전망을 다룬 기사라 제외했어요.",
+   "articles": [
+    {
+     "title": "[e키워드] 11월 물가 2.7% 석 달째 둔화…근원물가는 2.9% |",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9QS2ZJOFMycXl2anY0clZSUFI5WXJIeGxPa2dtQ3hJVEZnSzhxOUFBMWx4NUxRaUZRTjMteVJVeXVlekRLZ09JanR5a3JVMldBN0FFZVlwLWVxb3o0bXZIOXNLNWFBajRsQ3piTUV1dVZEWHhzUEE?oc=5",
+     "source": "시사저널e",
+     "published": "2026-12-02"
+    },
+    {
+     "title": "11월 소비자물가 2.7% 상승...근원물가는 더 뛰었다",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBRZHBLSG93Q3NQbEE1QURham56dGN1Z3JQbmprVEFrRGp4dE5lZlBoZU5WTUY5S1A5QUJvaTJabVU5WGg4YkRlbUg4RVdzY0hONUtQVFdR?oc=5",
+     "source": "중앙일보",
+     "published": "2026-12-02"
+    },
+    {
+     "title": "소비자물가 둔화에도 근원물가 3% 육박…반도체 가격 상승 여파",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBVeEMxWW0yWEZ0eTBRNFRINl9rUlJYZDlCcnBQaTNGTV9ycnJmdkYzOFQxYW40RFFJMjl4Z180S0hSTHFXeXNQa1ZoeWg1Mkc1ekpUdmRZbldlc0hKYmN4MTZWVEtBTjBTMnY4VHN3U0U?oc=5",
+     "source": "연합인포맥스",
+     "published": "2026-12-02"
+    }
+   ],
+   "provider": "구글 뉴스(한국어)",
+   "ai": true,
+   "checked_at": "2026-12-03",
+   "ai_status": "linked"
+  },
   "미국|국채10년|2026-11-01": {
    "country": "미국",
    "indicator": "국채10년",
