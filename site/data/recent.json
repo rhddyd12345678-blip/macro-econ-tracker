@@ -2,18 +2,6 @@
   "entries": [
     {
       "country": "한국",
-      "indicator": "CPI 헤드라인",
-      "date": "2026-09-01",
-      "added_date": "2026-10-04"
-    },
-    {
-      "country": "한국",
-      "indicator": "CPI 근원",
-      "date": "2026-09-01",
-      "added_date": "2026-10-04"
-    },
-    {
-      "country": "한국",
       "indicator": "국채10년",
       "date": "2026-08-01",
       "added_date": "2026-10-08"
@@ -383,6 +371,18 @@
       "indicator": "CPI 근원",
       "date": "2026-11-01",
       "added_date": "2026-12-03"
+    },
+    {
+      "country": "미국",
+      "indicator": "비농업고용",
+      "date": "2026-11-01",
+      "added_date": "2026-12-04"
+    },
+    {
+      "country": "미국",
+      "indicator": "실업률",
+      "date": "2026-11-01",
+      "added_date": "2026-12-04"
     }
   ]
 }

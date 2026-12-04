@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T16:42:08",
+  "generated_at": "2026-12-04T22:04:10",
   "indicators": [
     {
       "country": "미국",
@@ -15393,6 +15393,22 @@
       "indicator": "CPI 근원",
       "value": 2.85,
       "release_date": "2026-12-02",
+      "freq": "월간"
+    },
+    {
+      "date": "2026-11-01",
+      "country": "미국",
+      "indicator": "비농업고용",
+      "value": 159209.0,
+      "release_date": "2026-12-04",
+      "freq": "월간"
+    },
+    {
+      "date": "2026-11-01",
+      "country": "미국",
+      "indicator": "실업률",
+      "value": 4.0,
+      "release_date": "2026-12-04",
       "freq": "월간"
     }
   ]
