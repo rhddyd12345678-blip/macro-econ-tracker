@@ -1,6 +1,86 @@
 {
- "generated_at": "2026-12-04 22:04",
+ "generated_at": "2026-12-05 21:58",
  "notes": {
+  "미국|비농업고용|2026-11-01": {
+   "country": "미국",
+   "indicator": "비농업고용",
+   "period": "2026-11-01",
+   "release_date": "2026-12-04",
+   "value": 159209.0,
+   "prev": 159293.0,
+   "diff": -0.0527,
+   "unit": "%",
+   "hold": false,
+   "basis": "prev",
+   "summary": "11월 비농업고용이 시장 예상치(+9만 명)와 달리 6천 명 줄어 '깜짝 감소'로 보도됐고, 실업률은 오히려 내려갔다는 보도도 함께 나왔어요.",
+   "meaning": "일자리 수가 줄어들면 고용 시장이 식는 신호로 읽혀요. 다만 전체 고용 규모에 비하면 감소 폭(-0.05%)이 아주 작아서 큰 변화는 아니에요. 연준은 직전 회의에서 금리를 4.0%로 올렸고 물가도 3.7% 수준으로 목표(2%)보다 한참 높아요. 그래서 고용이 약해진 점은 추가 인상 부담을 덜어 주는 쪽으로, 높은 물가는 긴축을 이어 갈 이유로 읽힐 수 있어서 신호가 엇갈린다고 볼 수 있어요.",
+   "status": "review",
+   "reason": "기사들은 11월 고용 발표를 분명히 다루지만, 데이터상 수준 변화(약 -8만 4천 명)와 기사 제목의 -6천 명이 크게 달라요(전월치 수정 반영 여부 등 추정). 그래서 수치 기준을 사람이 확인해 주세요. / 자동 검사: 금지 표현 포함: 깜짝",
+   "articles": [
+    {
+     "title": "Breaking: US Nonfarm Payrolls decline by 6K in November vs. +90K forecast",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZjh2RC03dzhVNTZtaFJuRm9sTXpFMVFGNjhWcUs0dUhubEdrSXZ6R2dPcWJMa2JfOURnVlRrT2MwZUFnQklXWXduSU52Qno0RTNHX0NLWngxOW9jWmtMeWtFbmxVLTE4enBoUm1VM3N2dllydlNsaU82ZHA5Xy1RZUJPNllCSlE3VDlES3hjanVteGtkWmc?oc=5",
+     "source": "FXStreet",
+     "published": "2026-12-04"
+    },
+    {
+     "title": "Jobs market hits the brakes with 'shocking' 6,000 drop in November, clouding the picture for the Fed",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5uNFQ2b081aWRTVU0wQldTN0tHZmthMTdWRXd1N0dRbjczelgxNnRjUFZndTE0ZXdibFZUY3A1UFd5TWRTWEVDVHV5WXdUdTFLVDJrQWhUb2phVExLaUdodGN1OUlIQUNLUmZhdlRLNkPSAXZBVV95cUxQdEFGVDMzRVJXUTlZeUdBZU1fOEVFbXVaZmdydkhPR3lMbEdCV3podG43ZS12cHM2LXRGRGcxSVVIaGlMRl9NOEFxeXlwT0piTkJCSmlxdnVlbWNjakVEMmw1TVhiVEZmMVNITzc4WUxwRGtvOWl3?oc=5",
+     "source": "CNBC",
+     "published": "2026-12-04"
+    },
+    {
+     "title": "US Employers Unexpectedly Cut 6,000 Jobs, Unemployment Falls",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdlg5S3ZUSTdvc05iTzlEWDdYM0dwUEhlbjZJOEdEU0FQamctZ2tXX0kxaHlCNW5JNFVfQjlQVzJwbzY2Z3VmMUhwMzFyV3p5b19RS0NUYXoxdVpmU3E3NXZEejZseW5KWVR6UDVCNENQVkQ4b1ZJOVhINHBMNnRhS1FmZl9MV2gtNFdEU1RCMHd3cUVETk4xUWl3Y1VvYWJjNmlmaVBIN2dXZFN1YUF3?oc=5",
+     "source": "Bloomberg.com",
+     "published": "2026-12-04"
+    }
+   ],
+   "provider": "구글 뉴스",
+   "ai": true,
+   "checked_at": "2026-12-05",
+   "ai_status": "review"
+  },
+  "미국|실업률|2026-11-01": {
+   "country": "미국",
+   "indicator": "실업률",
+   "period": "2026-11-01",
+   "release_date": "2026-12-04",
+   "value": 4.0,
+   "prev": 4.1,
+   "diff": -0.1,
+   "unit": "%p",
+   "hold": false,
+   "basis": "prev",
+   "summary": "11월 미국 일자리가 예상과 달리 6,000개 줄었는데도 실업률은 4%로 내려갔다고 보도됐어요.",
+   "meaning": "보통 실업률이 내려가면 노동시장이 아직 탄탄하다는 신호로 읽히지만, 0.1%p 하락이라 큰 변화는 아니고 같은 달 일자리 수가 줄었다는 보도도 있어서 신호가 엇갈려요. 물가가 3.7% 정도로 목표치 2%보다 꽤 높고 연준이 최근 금리를 올린 상황이라, 실업률만 보면 연준이 금리를 서둘러 내리기보다 지금 수준을 유지할 여지가 있다고 볼 수 있어요.",
+   "status": "linked",
+   "reason": "후보 중 2·7·10번은 같은 날 나온 기사이고, 제목에서 11월 실업률 하락(4%)을 직접 언급했어요. 나머지는 일자리 수만 다루거나(0·1·3·4·6·8·9·11) 운송 부문 실업률이라(5) 제외했어요.",
+   "articles": [
+    {
+     "title": "U.S. unexpectedly lost 6,000 jobs in November even as unemployment rate dropped to 4%",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMWhLN2s4RTE3SzZ4VEJEeXlaakZFeXFTUTNwNUJFUlRhRGZ1THA0Vm5fNTk1VGRQWlhRbmcyQTRTa3R5NHo4QnJkSnR4U3RBemNsd0lfYmRReEVBZGQwS2NBdHRwZi1OWVZWUG9HN0w4M3ZJZF9hZ1J6Z3c4aUpNRGp3VGVRY0drMm11alEtcmttbmQtYWppRTdCZkExMHRiakRTb0pWRHgzcWxTTzV1S0FQZTM?oc=5",
+     "source": "CoinDesk",
+     "published": "2026-12-04"
+    },
+    {
+     "title": "US Employers Unexpectedly Cut 6,000 Jobs, Unemployment Falls",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdlg5S3ZUSTdvc05iTzlEWDdYM0dwUEhlbjZJOEdEU0FQamctZ2tXX0kxaHlCNW5JNFVfQjlQVzJwbzY2Z3VmMUhwMzFyV3p5b19RS0NUYXoxdVpmU3E3NXZEejZseW5KWVR6UDVCNENQVkQ4b1ZJOVhINHBMNnRhS1FmZl9MV2gtNFdEU1RCMHd3cUVETk4xUWl3Y1VvYWJjNmlmaVBIN2dXZFN1YUF3?oc=5",
+     "source": "Bloomberg.com",
+     "published": "2026-12-04"
+    },
+    {
+     "title": "The US lost jobs last month, unemployment ticked down",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQR0RURHB3S2c3cHFKZEplczFZX1N3ODIyTnRSa1NCWlVxcld4QTFDN0VBemJxYnJXeWtYWTBnRzByOUY4UVBHZGZFbk1TRWVmUkVoQmFnS2FLV29TMjNYNTAwRHljLXRzM0F2WFpQQVJva2ZqWWJVaVJtaFY0SVNfX2I2SENyNC1EQ0NQQnFfbXhJV0dWUFg3cUp1LXpwWGhyOG1YdnBLXzl2Z3FtS1E?oc=5",
+     "source": "Yahoo Finance",
+     "published": "2026-12-04"
+    }
+   ],
+   "provider": "구글 뉴스",
+   "ai": true,
+   "checked_at": "2026-12-05",
+   "ai_status": "linked"
+  },
   "한국|CPI 헤드라인|2026-11-01": {
    "country": "한국",
    "indicator": "CPI 헤드라인",
