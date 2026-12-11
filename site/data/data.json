@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T05:06:27",
+  "generated_at": "2026-12-11T07:11:46",
   "indicators": [
     {
       "country": "미국",
@@ -15409,6 +15409,22 @@
       "indicator": "실업률",
       "value": 4.0,
       "release_date": "2026-12-04",
+      "freq": "월간"
+    },
+    {
+      "date": "2026-11-01",
+      "country": "미국",
+      "indicator": "CPI 헤드라인",
+      "value": 3.7325,
+      "release_date": "2026-12-10",
+      "freq": "월간"
+    },
+    {
+      "date": "2026-11-01",
+      "country": "미국",
+      "indicator": "CPI 근원",
+      "value": 2.9268,
+      "release_date": "2026-12-10",
       "freq": "월간"
     }
   ]
