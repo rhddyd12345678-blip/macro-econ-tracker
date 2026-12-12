@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T07:11:46",
+  "generated_at": "2026-12-12T07:07:56",
   "indicators": [
     {
       "country": "미국",
@@ -15425,6 +15425,30 @@
       "indicator": "CPI 근원",
       "value": 2.9268,
       "release_date": "2026-12-10",
+      "freq": "월간"
+    },
+    {
+      "date": "2026-12-09",
+      "country": "미국",
+      "indicator": "정책금리(상단)",
+      "value": 4.25,
+      "release_date": "2026-12-09",
+      "freq": "수시"
+    },
+    {
+      "date": "2026-11-01",
+      "country": "독일",
+      "indicator": "국채10년",
+      "value": 3.29,
+      "release_date": null,
+      "freq": "월간"
+    },
+    {
+      "date": "2026-11-01",
+      "country": "프랑스",
+      "indicator": "국채10년",
+      "value": 4.81,
+      "release_date": null,
       "freq": "월간"
     }
   ]

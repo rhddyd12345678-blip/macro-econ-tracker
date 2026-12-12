@@ -383,6 +383,24 @@
       "indicator": "CPI 근원",
       "date": "2026-11-01",
       "added_date": "2026-12-11"
+    },
+    {
+      "country": "미국",
+      "indicator": "정책금리(상단)",
+      "date": "2026-12-09",
+      "added_date": "2026-12-12"
+    },
+    {
+      "country": "독일",
+      "indicator": "국채10년",
+      "date": "2026-11-01",
+      "added_date": "2026-12-12"
+    },
+    {
+      "country": "프랑스",
+      "indicator": "국채10년",
+      "date": "2026-11-01",
+      "added_date": "2026-12-12"
     }
   ]
 }

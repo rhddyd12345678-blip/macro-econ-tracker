@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11 07:11",
+ "generated_at": "2026-12-12 07:08",
  "model": "claude-opus-5-5",
  "items": [
   {
@@ -139,41 +139,42 @@
    "ai_status": "none"
   },
   {
-   "key": "한국|기준금리|2026-11-26",
-   "country": "한국",
-   "indicator": "기준금리",
-   "date": "2026-11-26",
-   "release_date": "2026-11-26",
-   "value": 3.25,
-   "prev": 3.0,
+   "key": "미국|정책금리(상단)|2026-12-09",
+   "country": "미국",
+   "indicator": "정책금리(상단)",
+   "date": "2026-12-09",
+   "release_date": "2026-12-09",
+   "value": 4.25,
+   "prev": 4.0,
    "diff": 0.25,
    "unit": "%p",
-   "provider": "구글 뉴스(한국어)",
-   "checked_at": "2026-11-26",
+   "basis": "prev",
+   "provider": "구글 뉴스",
+   "checked_at": "2026-12-12",
    "articles": [
     {
-     "title": "[1보] 한은, 기준금리 연 3.25%로 0.25%p 인상",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE01X0VwU1pCeDJmd1JYdlJkYVFoYkktU3RvUVRpZFg1LWkwMkE0OHZvY0x0RjYwdWVBOHRPY0VmdjBlbTYtcTZ6dnhlRkVsUGZ4WUh3LXduSmpSN3c?oc=5",
-     "source": "연합뉴스",
-     "published": "2026-11-26"
+     "title": "Federal Reserve raises interest rates by a quarter point despite pressure from Trump for cuts",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQkEzV2hPSGdoTW8wcm81QVB0ejBBMmsya21FQ2lfQXBYZ3RMZ2xSbWdCQjVlNFNYRGZLbzVRVEdIMnVaU05zNUpKcnd0ZFdiSkg1dkhHVGttdXl3TUkxYmM0ZWFIc2FncjhRLUxrN0RFMEQ0S2YzYVBQbnJmQWxZRWczdFFVcGtJT0hn?oc=5",
+     "source": "CBS News",
+     "published": "2026-12-09"
     },
     {
-     "title": "한은, 기준금리 0.25%p 인상…2년 만에 연 3.25%",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9kaWJkTjM5bmJlYUh1RFVHbWdhSTdLOVRLY2oxTDZhNFE0QTJMTzlLV0VoSGVpRmg3NVZoYUR2dWVra0VIdnEtakJTUFR1N0IwbzBETlBNNXRMMTlRYUlmUFcyb2xsVGJXMWhjbWVDM09tZw?oc=5",
-     "source": "한겨레",
-     "published": "2026-11-26"
+     "title": "Fed raises rates, sees more hikes coming; Warsh says inflation is too high",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNa0RHcS00ZkNJeWRWMlpTN1kzUnpYT1U1WHJtLWtmdDVKcEpyVXl0dk1xUllKajVtMjNhbmI1ZGlWX1RIVEpYQmppWGpVaThGaXQ1aEtKVTdnWG1ONDR0UGJfYmhick56NmZXdHd0OTBCbDFLZnU0aS1ZUDZ4OG1PMnFKUjZqMTFzR3oxdU1saU5mOFJZS1cwWnhFd2liVUhtQXBZT3EzQQ?oc=5",
+     "source": "Reuters",
+     "published": "2026-12-09"
     },
     {
-     "title": "한은, 기준금리 3.25%로 인상…내년 성장률 4.1% 전망",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA4RkF5WVV3WEJYWG85WUZ0d256bnVoazdjYXJLM0VIbkRkTERjNWprbDVPTWpYNUU0aFo3UjRudmZlUTd6cVJnYzM0bDZRZ3ZROENzSXFHMEM1ZUx5YlFlUFBtRzZwdw?oc=5",
-     "source": "KBS 뉴스",
-     "published": "2026-11-26"
+     "title": "US Federal Reserve raises interest rates in final meeting of the year",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNFpzM1FSZW9pRkdTZFYyVHVOMklHdGM1bkJIZ1pSWlRULWtSdTJhWmtUWmgyMDZ0MmRIcXd5V20wRzVfWWdRbjFoYkZVZnN6bW1JcFZxUlc4dFVKVjAwV1M0eHNTQmpMMmNKTHhjZ0ZiVC03ODFsZEZIRDV0aXlJNkppM2QxTFJwSFoyWTJhbHh0Z2cwS1ZpUEtlZ1p1c01FM2dGb1NZY0VQU0NxS192WVVpd9IBuAFBVV95cUxPSmF5TWpfTEczR3hBaFAyZmdDc0hkQjB0bHJsa19jYkJmbGc2ajNRS1BKbmJLV2R6OUtjampCZlIzTjJzckRjQzBYSzBmbjR3N1dNU3BZc2t0eWtCelBrZ2RjN1lrZ3NXT3lreHRaVF9nNEczcEpYWm1HSnZxLUhoMmtrTHp2aUlfWWJ0MUowSXFTYS1pbGVUVGlqYzd0a3Eya29zYTJFc2ZLSVlXWXUwdmkya0N4R3d5?oc=5",
+     "source": "Al Jazeera",
+     "published": "2026-12-09"
     }
    ],
    "ai": true,
    "status": "linked",
-   "summary": "발표 당일, 한국은행이 기준금리를 0.25%p 올려 연 3.25%로 정했다는 보도가 여러 곳에서 함께 나왔어요.",
-   "reason": "발표일과 같은 날(2026-11-26) 나온 기사 3건을 골랐고, 모두 한국 기준금리가 3.25%로 0.25%p 오른 내용을 제목에서 직접 다뤄 지표 변화와 정확히 맞아요. 사전 전망 기사([8])와 증시 시황 기사([9])는 제외했어요.",
+   "summary": "발표 당일, 트럼프 대통령이 인하를 압박하는 가운데 연준이 금리를 0.25%p 올렸다는 보도가 나왔어요.",
+   "reason": "발표일(12-09)에 나온 CBS·Reuters·Al Jazeera 기사가 연준의 0.25%p 금리 인상을 직접 다루고 있어 지표 변화와 맞아요. 다만 [5]는 12-11 날짜로 '동결'이라고 하고 [0]은 발표 전날 날짜로 '인상 후 회견'을 다루고 있어, 출처 날짜와 내용을 사람이 한 번 확인할 필요가 있어요.",
    "ai_status": "linked"
   }
  ],
