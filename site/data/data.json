@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T07:02:55",
+  "generated_at": "2026-12-16T22:15:25",
   "indicators": [
     {
       "country": "미국",
@@ -15456,7 +15456,7 @@
       "country": "일본",
       "indicator": "실업률",
       "value": 2.4,
-      "release_date": "2026-12-01",
+      "release_date": null,
       "freq": "월간"
     },
     {
