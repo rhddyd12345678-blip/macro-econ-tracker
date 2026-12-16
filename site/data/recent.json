@@ -1,18 +1,6 @@
 {
   "entries": [
     {
-      "country": "일본",
-      "indicator": "실업률",
-      "date": "2026-08-01",
-      "added_date": "2026-10-16"
-    },
-    {
-      "country": "일본",
-      "indicator": "국채10년",
-      "date": "2026-09-01",
-      "added_date": "2026-10-16"
-    },
-    {
       "country": "한국",
       "indicator": "취업자수",
       "date": "2026-09-01",
@@ -377,6 +365,18 @@
       "indicator": "국채10년",
       "date": "2026-11-01",
       "added_date": "2026-12-12"
+    },
+    {
+      "country": "일본",
+      "indicator": "실업률",
+      "date": "2026-10-01",
+      "added_date": "2026-12-16"
+    },
+    {
+      "country": "일본",
+      "indicator": "국채10년",
+      "date": "2026-11-01",
+      "added_date": "2026-12-16"
     }
   ]
 }
