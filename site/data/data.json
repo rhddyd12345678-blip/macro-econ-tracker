@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T22:15:25",
+  "generated_at": "2026-12-17T19:07:31",
   "indicators": [
     {
       "country": "미국",
@@ -15465,6 +15465,22 @@
       "indicator": "국채10년",
       "value": 2.64,
       "release_date": null,
+      "freq": "월간"
+    },
+    {
+      "date": "2026-11-01",
+      "country": "한국",
+      "indicator": "취업자수",
+      "value": 29139.0,
+      "release_date": "2026-12-16",
+      "freq": "월간"
+    },
+    {
+      "date": "2026-11-01",
+      "country": "한국",
+      "indicator": "실업률",
+      "value": 2.6,
+      "release_date": "2026-12-16",
       "freq": "월간"
     }
   ]
