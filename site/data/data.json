@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T19:07:31",
+  "generated_at": "2026-12-18T19:02:04",
   "indicators": [
     {
       "country": "미국",
@@ -15481,6 +15481,38 @@
       "indicator": "실업률",
       "value": 2.6,
       "release_date": "2026-12-16",
+      "freq": "월간"
+    },
+    {
+      "date": "2026-11-01",
+      "country": "일본",
+      "indicator": "CPI 헤드라인",
+      "value": 2.5,
+      "release_date": "2026-12-18",
+      "freq": "월간"
+    },
+    {
+      "date": "2026-11-01",
+      "country": "일본",
+      "indicator": "CPI 근원",
+      "value": 2.6,
+      "release_date": "2026-12-18",
+      "freq": "월간"
+    },
+    {
+      "date": "2026-11-01",
+      "country": "일본",
+      "indicator": "두바이유",
+      "value": 91.4005,
+      "release_date": null,
+      "freq": "월간"
+    },
+    {
+      "date": "2026-11-01",
+      "country": "한국",
+      "indicator": "두바이유",
+      "value": 91.4005,
+      "release_date": null,
       "freq": "월간"
     }
   ]

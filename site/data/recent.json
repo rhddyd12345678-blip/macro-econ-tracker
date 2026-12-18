@@ -377,6 +377,30 @@
       "indicator": "실업률",
       "date": "2026-11-01",
       "added_date": "2026-12-17"
+    },
+    {
+      "country": "일본",
+      "indicator": "CPI 헤드라인",
+      "date": "2026-11-01",
+      "added_date": "2026-12-18"
+    },
+    {
+      "country": "일본",
+      "indicator": "CPI 근원",
+      "date": "2026-11-01",
+      "added_date": "2026-12-18"
+    },
+    {
+      "country": "일본",
+      "indicator": "두바이유",
+      "date": "2026-11-01",
+      "added_date": "2026-12-18"
+    },
+    {
+      "country": "한국",
+      "indicator": "두바이유",
+      "date": "2026-11-01",
+      "added_date": "2026-12-18"
     }
   ]
 }
