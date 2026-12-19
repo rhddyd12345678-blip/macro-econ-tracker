@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18 19:02",
+ "generated_at": "2026-12-19 18:34",
  "model": "claude-opus-5-5",
  "items": [
   {
@@ -52,14 +52,33 @@
    "diff": -17.7902,
    "unit": "%",
    "basis": "prev",
-   "provider": "검색 실패",
-   "checked_at": "2026-12-18",
-   "articles": [],
-   "ai": false,
-   "status": "none",
-   "summary": "",
-   "reason": "발표일 앞뒤 기간에 검색된 기사가 없어요",
-   "ai_status": "none"
+   "provider": "구글 뉴스",
+   "checked_at": "2026-12-19",
+   "articles": [
+    {
+     "title": "Dubai Benchmark Slips Into Contango for the First Time Since July",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOU1ExRGNHcjkzZmdSNWo4bW5qVUx3U1lZczBrU3JsR2x6OHBtQktvZGk0ZmRuSWg5TFpZZ1BzeXlPNTQtT0ZTRlJaNlJ0MWstMEZFeUdSRUxOQzA1d3lNMk40UWwyVlVMMlRPNnZBRnotS2tRT29nWi1DbUhJeGNVX2VHb21qekJOWUluX2dDa3RpaHd2c1V5eDNMbzNqT0ZTblljOTgxXzgwX0wxczBQMTJfY2hEODZvbXpUejB30gHDAUFVX3lxTFBmYmJqUmJHQkJ5NWt0SHRmWlltRzZEbWZaR0JGck0yM1Z2dHlHUkZuNzQxcWMxeWcxMTdJc1RrUFRzTWRBMTlfS19WcjFmTVJUR0U4UU1vTEFON0lGa1k3YUZ2Mk9EYVh5MWllS1pzTmh0SnhQQzZGeFJITmJJbmYtNWNQRndIaHZGLWxrU1cydmdLY2ZYek9oZ3NNM0U4NGZ2Uy1LRzVFNFVaUlVseHM4Z25zSzRVZmtxUXRwcEVWQlRROA?oc=5",
+     "source": "Crude Oil Prices Today | OilPrice.com",
+     "published": "2026-11-03"
+    },
+    {
+     "title": "Middle East Oil Markets Flash Signs of Abundance as Flows Rise",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMGpOVXZTVFhvMS1QSjdGLWVROThtRVFHOTNaQ24zU0V3bHN3N1QzSHJUVFhTSmFLdFpObGJhNkhwYWFpYUZPT2pHMEJpTERTNkc0OGpWbG9pcXFTMzNwaUo4Z2VWLXdYS3JNR3dvdlNlSEZPenpXNGo5WVo0U1VURmxwQkFmR1FCbktsSzY5ME11SlRlMTRKUVBuUEZIaS1JMkRnaGRNbkRDYUNRSUNTRTBoMA?oc=5",
+     "source": "Bloomberg",
+     "published": "2026-11-02"
+    },
+    {
+     "title": "SOMO cuts Basrah Medium and Heavy prices for Asia in December as Saudi Arabia also cuts",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE41cUFsQXAxeE5XdU1qQ1g0SVQzQlJiT3BQQ2hWVW9uak5aU0R4cXRxUVhVYkx4YV85b0xxaEswbDNyMF9QNTUyNDBLbnZINF9KZnB6QnZjc19pSUY3WmdtWTVycVR2eVlJd1BTSkNfaTF0bXc?oc=5",
+     "source": "Oil & Gas Middle East",
+     "published": "2026-11-10"
+    }
+   ],
+   "ai": true,
+   "status": "linked",
+   "summary": "같은 시기에 두바이유 시장에서 공급 여유 신호가 보였고, 중동산 원유 판매가격을 내린다는 소식도 함께 나왔어요.",
+   "reason": "[1]은 두바이 기준유가가 약세 구조(콘탱고)로 바뀌었다는 기사여서 지표와 직접 관련 있어 linked로 판단했고, [3] 중동 원유 공급 증가와 [5] 이라크·사우디의 아시아향 판매가격 인하는 같은 중동산 원유 가격 흐름을 다뤄 함께 골랐으며, 대만·필리핀 국내 연료가, 한국 수입물가, WTI·선물 시황 기사는 다른 지표이거나 일반 시황이라 뺐다.",
+   "ai_status": "linked"
   },
   {
    "key": "미국|WTI|2026-11-01",
