@@ -1,34 +1,34 @@
 {
-  "generated_at": "2026-12-20T18:36:22",
-  "as_of": "2026-12-18",
+  "generated_at": "2026-12-21T22:08:36",
+  "as_of": "2026-12-21",
   "sample": {
     "start": "2021-09-01",
-    "end": "2026-12-18",
-    "n_days": 1301
+    "end": "2026-12-21",
+    "n_days": 1302
   },
   "position": {
-    "as_of": "2026-12-18",
-    "value": 1349.9,
-    "percentile_1y": 22.4,
-    "n_1y": 246,
-    "percentile_3y": 22.3,
-    "n_3y": 734,
-    "percentile_5y": 48.5,
+    "as_of": "2026-12-21",
+    "value": 1340.9,
+    "percentile_1y": 15.9,
+    "n_1y": 245,
+    "percentile_3y": 17.6,
+    "n_3y": 732,
+    "percentile_5y": 44.5,
     "n_5y": 1228,
     "high_52w": 1554.4,
     "low_52w": 1315.2,
-    "dev_from_high_52w_pct": -13.156,
-    "dev_from_low_52w_pct": 2.638,
-    "ma20": 1331.95,
-    "dev_from_ma20_pct": 1.348,
-    "ma60": 1338.41,
-    "dev_from_ma60_pct": 0.859,
-    "ma120": 1386.42,
-    "dev_from_ma120_pct": -2.634,
-    "mean_5y": 1361.31,
-    "std_5y": 79.39,
-    "z_score_5y": -0.144,
-    "percentile_5y_expanding_latest": 48.5
+    "dev_from_high_52w_pct": -13.735,
+    "dev_from_low_52w_pct": 1.954,
+    "ma20": 1332.13,
+    "dev_from_ma20_pct": 0.658,
+    "ma60": 1337.68,
+    "dev_from_ma60_pct": 0.24,
+    "ma120": 1384.71,
+    "dev_from_ma120_pct": -3.164,
+    "mean_5y": 1361.44,
+    "std_5y": 79.23,
+    "z_score_5y": -0.259,
+    "percentile_5y_expanding_latest": 44.5
   },
   "swings": [
     {
@@ -1514,7 +1514,8 @@
       "2026-12-15",
       "2026-12-16",
       "2026-12-17",
-      "2026-12-18"
+      "2026-12-18",
+      "2026-12-21"
     ],
     "value": [
       1162.8,
@@ -2817,7 +2818,8 @@
       1321.5,
       1335.7,
       1350.8,
-      1349.9
+      1349.9,
+      1340.9
     ]
   },
   "dollar_decomposition": {
@@ -4071,7 +4073,12 @@
         "2026-12-08",
         "2026-12-09",
         "2026-12-10",
-        "2026-12-11"
+        "2026-12-11",
+        "2026-12-14",
+        "2026-12-15",
+        "2026-12-16",
+        "2026-12-17",
+        "2026-12-18"
       ],
       "krw_usd_index": [
         100.0,
@@ -5322,7 +5329,12 @@
         113.106,
         113.244,
         113.519,
-        113.485
+        113.485,
+        114.508,
+        113.648,
+        114.869,
+        116.168,
+        116.09
       ],
       "dollar_index_index": [
         100.0,
@@ -6573,7 +6585,12 @@
         110.51,
         110.352,
         110.924,
-        110.886
+        110.886,
+        111.253,
+        111.251,
+        111.748,
+        111.437,
+        111.523
       ],
       "won_strength_index": [
         100.0,
@@ -7824,33 +7841,38 @@
         102.349,
         102.621,
         102.34,
-        102.344
+        102.344,
+        102.926,
+        102.154,
+        102.793,
+        104.245,
+        104.095
       ]
     },
     "contributions": {
       "1m": {
-        "start_date": "2026-11-12",
-        "end_date": "2026-12-11",
-        "total_pct": -1.279,
-        "dollar_factor_pct": 2.135,
-        "won_factor_pct": -3.343,
-        "dollar_factor_share_of_log": -1.641
+        "start_date": "2026-11-18",
+        "end_date": "2026-12-18",
+        "total_pct": 0.829,
+        "dollar_factor_pct": 2.227,
+        "won_factor_pct": -1.367,
+        "dollar_factor_share_of_log": 2.668
       },
       "3m": {
-        "start_date": "2026-09-11",
-        "end_date": "2026-12-11",
-        "total_pct": -1.39,
-        "dollar_factor_pct": 5.877,
-        "won_factor_pct": -6.864,
-        "dollar_factor_share_of_log": -4.08
+        "start_date": "2026-09-18",
+        "end_date": "2026-12-18",
+        "total_pct": -2.202,
+        "dollar_factor_pct": 5.327,
+        "won_factor_pct": -7.149,
+        "dollar_factor_share_of_log": -2.33
       },
       "6m": {
-        "start_date": "2026-06-11",
-        "end_date": "2026-12-11",
-        "total_pct": -13.321,
-        "dollar_factor_pct": 4.198,
-        "won_factor_pct": -16.813,
-        "dollar_factor_share_of_log": -0.288
+        "start_date": "2026-06-18",
+        "end_date": "2026-12-18",
+        "total_pct": -10.768,
+        "dollar_factor_pct": 4.555,
+        "won_factor_pct": -14.656,
+        "dollar_factor_share_of_log": -0.391
       }
     }
   },
@@ -9463,7 +9485,8 @@
           "2026-12-15",
           "2026-12-16",
           "2026-12-17",
-          "2026-12-18"
+          "2026-12-18",
+          "2026-12-21"
         ],
         "value": [
           5.361,
@@ -10746,7 +10769,8 @@
           6.938,
           7.929,
           8.592,
-          8.6
+          8.6,
+          8.834
         ]
       },
       "60": {
@@ -11991,7 +12015,8 @@
           "2026-12-15",
           "2026-12-16",
           "2026-12-17",
-          "2026-12-18"
+          "2026-12-18",
+          "2026-12-21"
         ],
         "value": [
           5.286,
@@ -13234,7 +13259,8 @@
           8.317,
           8.298,
           8.431,
-          8.409
+          8.409,
+          8.505
         ]
       },
       "120": {
@@ -14419,7 +14445,8 @@
           "2026-12-15",
           "2026-12-16",
           "2026-12-17",
-          "2026-12-18"
+          "2026-12-18",
+          "2026-12-21"
         ],
         "value": [
           4.772,
@@ -15602,27 +15629,28 @@
           7.408,
           7.603,
           7.807,
-          7.803
+          7.803,
+          7.801
         ]
       }
     },
     "latest": {
-      "20": 8.6,
-      "60": 8.409,
-      "120": 7.803
+      "20": 8.834,
+      "60": 8.505,
+      "120": 7.801
     },
     "percentile_5y": {
-      "20": 61.0,
-      "60": 57.2,
-      "120": 34.0
+      "20": 64.2,
+      "60": 60.4,
+      "120": 33.9
     },
     "median_5y": {
-      "20": 7.862,
-      "60": 8.153,
-      "120": 8.38
+      "20": 7.864,
+      "60": 8.155,
+      "120": 8.379
     },
     "daily_return_5y": {
-      "std_pct": 0.5432,
+      "std_pct": 0.5435,
       "abs_p95_pct": 1.1035,
       "abs_p99_pct": 1.6498,
       "n": 1228
@@ -15630,93 +15658,92 @@
     "recent_month": {
       "min_pct": -0.754,
       "max_pct": 1.124,
-      "n": 23
+      "n": 21
     },
     "forward_return_distribution_5y": {
       "1m": {
         "p5": -4.845,
         "p25": -1.316,
-        "p50": 0.307,
-        "p75": 1.902,
-        "p95": 4.399,
-        "n": 1209
+        "p50": 0.286,
+        "p75": 1.899,
+        "p95": 4.398,
+        "n": 1211
       },
       "3m": {
-        "p5": -9.838,
-        "p25": -2.095,
-        "p50": 1.411,
-        "p75": 3.853,
-        "p95": 8.052,
-        "n": 1170
+        "p5": -9.84,
+        "p25": -2.096,
+        "p50": 1.407,
+        "p75": 3.855,
+        "p95": 8.053,
+        "n": 1169
       },
       "6m": {
-        "p5": -9.408,
-        "p25": -2.055,
-        "p50": 2.129,
-        "p75": 5.177,
-        "p95": 10.879,
-        "n": 1106
+        "p5": -9.594,
+        "p25": -2.081,
+        "p50": 2.089,
+        "p75": 5.153,
+        "p95": 10.874,
+        "n": 1108
       }
     }
   },
   "analogs": {
     "current": {
-      "percentile_5y": 48.5,
+      "percentile_5y": 44.5,
       "spread_kr_us_sign": -1
     },
-    "n_candidates": 11,
+    "n_candidates": 10,
     "candidate_dates": [
-      "2022-12-23",
+      "2022-12-30",
       "2023-01-02",
       "2023-02-01",
-      "2023-06-12",
-      "2023-07-12",
+      "2023-06-14",
+      "2023-07-13",
       "2023-08-01",
-      "2023-11-07",
+      "2023-11-20",
       "2023-12-01",
       "2024-01-02",
-      "2024-09-30",
       "2024-10-02"
     ],
     "horizons": {
       "1m": {
-        "n": 11,
-        "median_pct": 1.722,
-        "p25_pct": -0.035,
-        "p75_pct": 4.31,
+        "n": 10,
+        "median_pct": 1.548,
+        "p25_pct": -0.096,
+        "p75_pct": 3.691,
         "mae": {
-          "weak_won_bet_median_pct": -0.962,
-          "weak_won_bet_worst_pct": -3.299,
-          "weak_won_bet_worst_day": 25,
-          "strong_won_bet_median_pct": 2.503,
+          "weak_won_bet_median_pct": -0.415,
+          "weak_won_bet_worst_pct": -3.046,
+          "weak_won_bet_worst_day": 29,
+          "strong_won_bet_median_pct": 2.891,
           "strong_won_bet_worst_pct": 7.036,
           "strong_won_bet_worst_day": 27
         }
       },
       "3m": {
-        "n": 11,
-        "median_pct": 3.444,
-        "p25_pct": 2.663,
-        "p75_pct": 7.375,
+        "n": 10,
+        "median_pct": 3.846,
+        "p25_pct": 3.128,
+        "p75_pct": 5.582,
         "mae": {
-          "weak_won_bet_median_pct": -0.962,
-          "weak_won_bet_worst_pct": -4.451,
-          "weak_won_bet_worst_day": 42,
-          "strong_won_bet_median_pct": 4.608,
+          "weak_won_bet_median_pct": -0.726,
+          "weak_won_bet_worst_pct": -3.788,
+          "weak_won_bet_worst_day": 35,
+          "strong_won_bet_median_pct": 4.813,
           "strong_won_bet_worst_pct": 12.794,
           "strong_won_bet_worst_day": 89
         }
       },
       "6m": {
-        "n": 11,
-        "median_pct": 4.687,
-        "p25_pct": 2.65,
-        "p75_pct": 6.88,
+        "n": 10,
+        "median_pct": 4.399,
+        "p25_pct": 3.518,
+        "p75_pct": 6.179,
         "mae": {
-          "weak_won_bet_median_pct": -0.962,
-          "weak_won_bet_worst_pct": -4.451,
-          "weak_won_bet_worst_day": 42,
-          "strong_won_bet_median_pct": 7.067,
+          "weak_won_bet_median_pct": -0.726,
+          "weak_won_bet_worst_pct": -3.788,
+          "weak_won_bet_worst_day": 35,
+          "strong_won_bet_median_pct": 7.304,
           "strong_won_bet_worst_pct": 12.794,
           "strong_won_bet_worst_day": 89
         }
@@ -15783,19 +15810,19 @@
       "date": "2026-12-25",
       "country": "일본",
       "indicator": "실업률",
-      "d_day": 5
+      "d_day": 4
     },
     {
       "date": "2026-12-31",
       "country": "한국",
       "indicator": "CPI 헤드라인",
-      "d_day": 11
+      "d_day": 10
     },
     {
       "date": "2026-12-31",
       "country": "한국",
       "indicator": "CPI 근원",
-      "d_day": 11
+      "d_day": 10
     }
   ],
   "methodology_note": "이 데이터는 원/달러 환율의 과거 대비 위치와 과거 통계를 보여줄 뿐 향후 방향을 예측하지 않습니다. 단기 환율은 펀더멘털 모형이 단순 예측을 이기지 못한다는 연구 결과가 일반적이며, 고점·저점은 사후에만 확정됩니다. 표본은 제한적(2021-09~현재)이고 독립적인 국면은 이보다 훨씬 적습니다. 과거 최대 역행폭은 미래 손실의 상한이 아닙니다. 투자 판단과 그 결과는 본인 책임입니다."
