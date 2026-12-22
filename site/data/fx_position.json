@@ -1,34 +1,34 @@
 {
-  "generated_at": "2026-12-21T22:08:36",
-  "as_of": "2026-12-21",
+  "generated_at": "2026-12-22T20:28:19",
+  "as_of": "2026-12-22",
   "sample": {
     "start": "2021-09-01",
-    "end": "2026-12-21",
-    "n_days": 1302
+    "end": "2026-12-22",
+    "n_days": 1303
   },
   "position": {
-    "as_of": "2026-12-21",
-    "value": 1340.9,
-    "percentile_1y": 15.9,
-    "n_1y": 245,
-    "percentile_3y": 17.6,
+    "as_of": "2026-12-22",
+    "value": 1337.2,
+    "percentile_1y": 12.2,
+    "n_1y": 246,
+    "percentile_3y": 14.6,
     "n_3y": 732,
-    "percentile_5y": 44.5,
+    "percentile_5y": 41.3,
     "n_5y": 1228,
     "high_52w": 1554.4,
     "low_52w": 1315.2,
-    "dev_from_high_52w_pct": -13.735,
-    "dev_from_low_52w_pct": 1.954,
-    "ma20": 1332.13,
-    "dev_from_ma20_pct": 0.658,
-    "ma60": 1337.68,
-    "dev_from_ma60_pct": 0.24,
-    "ma120": 1384.71,
-    "dev_from_ma120_pct": -3.164,
-    "mean_5y": 1361.44,
-    "std_5y": 79.23,
-    "z_score_5y": -0.259,
-    "percentile_5y_expanding_latest": 44.5
+    "dev_from_high_52w_pct": -13.973,
+    "dev_from_low_52w_pct": 1.673,
+    "ma20": 1331.66,
+    "dev_from_ma20_pct": 0.416,
+    "ma60": 1337.3,
+    "dev_from_ma60_pct": -0.008,
+    "ma120": 1382.99,
+    "dev_from_ma120_pct": -3.311,
+    "mean_5y": 1361.56,
+    "std_5y": 79.08,
+    "z_score_5y": -0.308,
+    "percentile_5y_expanding_latest": 41.3
   },
   "swings": [
     {
@@ -1515,7 +1515,8 @@
       "2026-12-16",
       "2026-12-17",
       "2026-12-18",
-      "2026-12-21"
+      "2026-12-21",
+      "2026-12-22"
     ],
     "value": [
       1162.8,
@@ -2819,7 +2820,8 @@
       1335.7,
       1350.8,
       1349.9,
-      1340.9
+      1340.9,
+      1337.2
     ]
   },
   "dollar_decomposition": {
@@ -9486,7 +9488,8 @@
           "2026-12-16",
           "2026-12-17",
           "2026-12-18",
-          "2026-12-21"
+          "2026-12-21",
+          "2026-12-22"
         ],
         "value": [
           5.361,
@@ -10770,7 +10773,8 @@
           7.929,
           8.592,
           8.6,
-          8.834
+          8.834,
+          8.509
         ]
       },
       "60": {
@@ -12016,7 +12020,8 @@
           "2026-12-16",
           "2026-12-17",
           "2026-12-18",
-          "2026-12-21"
+          "2026-12-21",
+          "2026-12-22"
         ],
         "value": [
           5.286,
@@ -13260,7 +13265,8 @@
           8.298,
           8.431,
           8.409,
-          8.505
+          8.505,
+          7.732
         ]
       },
       "120": {
@@ -14446,7 +14452,8 @@
           "2026-12-16",
           "2026-12-17",
           "2026-12-18",
-          "2026-12-21"
+          "2026-12-21",
+          "2026-12-22"
         ],
         "value": [
           4.772,
@@ -15630,27 +15637,28 @@
           7.603,
           7.807,
           7.803,
-          7.801
+          7.801,
+          7.804
         ]
       }
     },
     "latest": {
-      "20": 8.834,
-      "60": 8.505,
-      "120": 7.801
+      "20": 8.509,
+      "60": 7.732,
+      "120": 7.804
     },
     "percentile_5y": {
-      "20": 64.2,
-      "60": 60.4,
-      "120": 33.9
+      "20": 59.1,
+      "60": 40.3,
+      "120": 34.2
     },
     "median_5y": {
-      "20": 7.864,
+      "20": 7.865,
       "60": 8.155,
-      "120": 8.379
+      "120": 8.378
     },
     "daily_return_5y": {
-      "std_pct": 0.5435,
+      "std_pct": 0.5434,
       "abs_p95_pct": 1.1035,
       "abs_p99_pct": 1.6498,
       "n": 1228
@@ -15658,7 +15666,7 @@
     "recent_month": {
       "min_pct": -0.754,
       "max_pct": 1.124,
-      "n": 21
+      "n": 22
     },
     "forward_return_distribution_5y": {
       "1m": {
@@ -15670,35 +15678,34 @@
         "n": 1211
       },
       "3m": {
-        "p5": -9.84,
-        "p25": -2.096,
-        "p50": 1.407,
-        "p75": 3.855,
-        "p95": 8.053,
-        "n": 1169
+        "p5": -9.841,
+        "p25": -2.101,
+        "p50": 1.403,
+        "p75": 3.862,
+        "p95": 8.054,
+        "n": 1168
       },
       "6m": {
-        "p5": -9.594,
-        "p25": -2.081,
-        "p50": 2.089,
-        "p75": 5.153,
-        "p95": 10.874,
-        "n": 1108
+        "p5": -9.595,
+        "p25": -2.099,
+        "p50": 2.063,
+        "p75": 5.141,
+        "p95": 10.876,
+        "n": 1107
       }
     }
   },
   "analogs": {
     "current": {
-      "percentile_5y": 44.5,
+      "percentile_5y": 41.3,
       "spread_kr_us_sign": -1
     },
-    "n_candidates": 10,
+    "n_candidates": 9,
     "candidate_dates": [
-      "2022-12-30",
-      "2023-01-02",
+      "2023-01-10",
       "2023-02-01",
       "2023-06-14",
-      "2023-07-13",
+      "2023-07-14",
       "2023-08-01",
       "2023-11-20",
       "2023-12-01",
@@ -15707,43 +15714,43 @@
     ],
     "horizons": {
       "1m": {
-        "n": 10,
-        "median_pct": 1.548,
-        "p25_pct": -0.096,
-        "p75_pct": 3.691,
+        "n": 9,
+        "median_pct": 3.343,
+        "p25_pct": 0.796,
+        "p75_pct": 3.808,
         "mae": {
-          "weak_won_bet_median_pct": -0.415,
-          "weak_won_bet_worst_pct": -3.046,
-          "weak_won_bet_worst_day": 29,
-          "strong_won_bet_median_pct": 2.891,
+          "weak_won_bet_median_pct": -0.313,
+          "weak_won_bet_worst_pct": -2.206,
+          "weak_won_bet_worst_day": 24,
+          "strong_won_bet_median_pct": 3.518,
           "strong_won_bet_worst_pct": 7.036,
           "strong_won_bet_worst_day": 27
         }
       },
       "3m": {
-        "n": 10,
-        "median_pct": 3.846,
-        "p25_pct": 3.128,
-        "p75_pct": 5.582,
+        "n": 9,
+        "median_pct": 4.991,
+        "p25_pct": 3.937,
+        "p75_pct": 5.951,
         "mae": {
-          "weak_won_bet_median_pct": -0.726,
-          "weak_won_bet_worst_pct": -3.788,
-          "weak_won_bet_worst_day": 35,
-          "strong_won_bet_median_pct": 4.813,
+          "weak_won_bet_median_pct": -0.518,
+          "weak_won_bet_worst_pct": -2.206,
+          "weak_won_bet_worst_day": 24,
+          "strong_won_bet_median_pct": 6.328,
           "strong_won_bet_worst_pct": 12.794,
           "strong_won_bet_worst_day": 89
         }
       },
       "6m": {
-        "n": 10,
-        "median_pct": 4.399,
-        "p25_pct": 3.518,
-        "p75_pct": 6.179,
+        "n": 9,
+        "median_pct": 4.697,
+        "p25_pct": 3.494,
+        "p75_pct": 6.672,
         "mae": {
-          "weak_won_bet_median_pct": -0.726,
-          "weak_won_bet_worst_pct": -3.788,
-          "weak_won_bet_worst_day": 35,
-          "strong_won_bet_median_pct": 7.304,
+          "weak_won_bet_median_pct": -0.518,
+          "weak_won_bet_worst_pct": -2.206,
+          "weak_won_bet_worst_day": 24,
+          "strong_won_bet_median_pct": 7.795,
           "strong_won_bet_worst_pct": 12.794,
           "strong_won_bet_worst_day": 89
         }
@@ -15810,19 +15817,19 @@
       "date": "2026-12-25",
       "country": "일본",
       "indicator": "실업률",
-      "d_day": 4
+      "d_day": 3
     },
     {
       "date": "2026-12-31",
       "country": "한국",
       "indicator": "CPI 헤드라인",
-      "d_day": 10
+      "d_day": 9
     },
     {
       "date": "2026-12-31",
       "country": "한국",
       "indicator": "CPI 근원",
-      "d_day": 10
+      "d_day": 9
     }
   ],
   "methodology_note": "이 데이터는 원/달러 환율의 과거 대비 위치와 과거 통계를 보여줄 뿐 향후 방향을 예측하지 않습니다. 단기 환율은 펀더멘털 모형이 단순 예측을 이기지 못한다는 연구 결과가 일반적이며, 고점·저점은 사후에만 확정됩니다. 표본은 제한적(2021-09~현재)이고 독립적인 국면은 이보다 훨씬 적습니다. 과거 최대 역행폭은 미래 손실의 상한이 아닙니다. 투자 판단과 그 결과는 본인 책임입니다."
