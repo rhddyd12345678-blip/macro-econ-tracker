@@ -1,42 +1,6 @@
 {
   "entries": [
     {
-      "country": "일본",
-      "indicator": "CPI 헤드라인",
-      "date": "2026-09-01",
-      "added_date": "2026-10-23"
-    },
-    {
-      "country": "일본",
-      "indicator": "CPI 근원",
-      "date": "2026-09-01",
-      "added_date": "2026-10-23"
-    },
-    {
-      "country": "일본",
-      "indicator": "두바이유",
-      "date": "2026-08-01",
-      "added_date": "2026-10-23"
-    },
-    {
-      "country": "일본",
-      "indicator": "두바이유",
-      "date": "2026-09-01",
-      "added_date": "2026-10-23"
-    },
-    {
-      "country": "한국",
-      "indicator": "두바이유",
-      "date": "2026-08-01",
-      "added_date": "2026-10-23"
-    },
-    {
-      "country": "한국",
-      "indicator": "두바이유",
-      "date": "2026-09-01",
-      "added_date": "2026-10-23"
-    },
-    {
       "country": "한국",
       "indicator": "실질GDP 성장률",
       "date": "2026-07-01",
@@ -401,6 +365,12 @@
       "indicator": "두바이유",
       "date": "2026-11-01",
       "added_date": "2026-12-18"
+    },
+    {
+      "country": "미국",
+      "indicator": "PCE 근원",
+      "date": "2026-11-01",
+      "added_date": "2026-12-23"
     }
   ]
 }

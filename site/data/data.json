@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T20:28:20",
+  "generated_at": "2026-12-23T20:01:38",
   "indicators": [
     {
       "country": "미국",
@@ -15513,6 +15513,14 @@
       "indicator": "두바이유",
       "value": 91.4005,
       "release_date": null,
+      "freq": "월간"
+    },
+    {
+      "date": "2026-11-01",
+      "country": "미국",
+      "indicator": "PCE 근원",
+      "value": 3.4131,
+      "release_date": "2026-12-23",
       "freq": "월간"
     }
   ]
