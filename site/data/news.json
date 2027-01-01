@@ -1,122 +1,44 @@
 {
- "generated_at": "2026-12-31 20:58",
+ "generated_at": "2027-01-01 21:24",
  "model": "claude-opus-5-5",
  "items": [
   {
-   "key": "독일|브렌트|2026-11-01",
-   "country": "국제",
-   "indicator": "브렌트",
-   "date": "2026-11-01",
-   "release_date": null,
-   "value": 95.04,
-   "prev": 124.83,
-   "diff": -23.8645,
-   "unit": "%",
-   "basis": "prev",
-   "provider": "구글 뉴스",
-   "checked_at": "2026-12-01",
-   "articles": [
-    {
-     "title": "Brent Crude Falls Below $90 for First Time Since August",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVHpRVnZiMHNiRlNlaW1wWFJWOWN3elpyZXlVSjNtcHBnVmtjU3JqUGRsdEFGeVFqVkVKLWZhYXF6TDViZDEtcWhUZUkwWE1RME9BQ3RMd0xsRTlYaHRCS2V1cXpxcjRDbl85d3FiXzg5elFKRk5pdm5lRTdjd3lKNlZIcTdFRjdGUG9OcUdORkh5anBhSG9pQnB5clF1WjM3SXFwQVAza1M1ejJhZ2Nv0gG0AUFVX3lxTFB2dDJ2VHZ5LTVibDh6ZFFMQ0F0Y0RjM21TMzFsU0w5RDJJaGgxUmczeVR3RWFmZEZjaTdXbWNKb2pWM05uU2l2ektUeHo0VHBiOGllZ0ZfSlBSRGV2ZUNDNTdLVWhVUXlSWmxyT2J5UnU3T3l0elFkdHpuUWY4NnN1SnJWdE9Ta3NYYjZsR0RIMlItaWhWV3hmV2tkTXFBc0ZSeXhZYVluZ3VURFRXMzgzZHpCYw?oc=5",
-     "source": "Crude Oil Prices Today | OilPrice.com",
-     "published": "2026-11-10"
-    },
-    {
-     "title": "Oil drops 7% as Iran signals openness to peace talks",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPeHdxcnVlWmx5T1pjbDZQS19XeXlYTW1xZmNONnJQWHk4YU1EQTRzZFZQVEJxYjd6WEJTN2pfZC10ZGlzXzVURVdHZkg1RjZGY2tjN0ZVRjNRc0p4UmQ1c2F6MUt4eEpHSml6Z3Q4WHpqV094aEo0dTlVbk00OGFBazlmdGhsWGdtckFHQjlBTVU5Q0FRR3hxUnVmcVpPeGZsTHBlWmhTdw?oc=5",
-     "source": "Reuters",
-     "published": "2026-11-02"
-    },
-    {
-     "title": "Oil prices drop below $100 as midterms fuel hope for an end to the Iran war",
-     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPSGJKNnFMbzBpa0NfandzTGhDY0N4ZHZZMjBRbkRkbGJiUWZyeUR6aXo1b3FRSVhCVDZjdzY3N1BLQkw1VGtHZVBBYjJ6NEVHS1A4cUluRkt3eFJuNkxoeDVvY2s1R3NvY2FlNXRkZTdfblhMM09FaGNpOVh1cnljczg3bnhvZw?oc=5",
-     "source": "NBC News",
-     "published": "2026-11-04"
-    }
-   ],
-   "ai": true,
-   "status": "linked",
-   "summary": "같은 달에 브렌트유가 90달러 아래로 내려갔다는 보도와 이란 평화 협상 관련 소식이 함께 나왔어요.",
-   "reason": "기준 달 안에 나온 [10]은 브렌트유 하락을 직접 다루고, [11]·[6]은 같은 달 초 유가가 크게 내린 것을 보도해 지표 하락과 맞으며, 미국 원유(WTI) 기사 [0]과 유가 상승·전망 기사는 뺐어요.",
-   "ai_status": "linked"
-  },
-  {
-   "key": "한국|두바이유|2026-11-01",
-   "country": "국제",
-   "indicator": "두바이유",
-   "date": "2026-11-01",
-   "release_date": null,
-   "value": 91.4005,
-   "prev": 111.1795,
-   "diff": -17.7902,
-   "unit": "%",
-   "basis": "prev",
-   "provider": "구글 뉴스",
-   "checked_at": "2026-12-19",
-   "articles": [
-    {
-     "title": "Dubai Benchmark Slips Into Contango for the First Time Since July",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOU1ExRGNHcjkzZmdSNWo4bW5qVUx3U1lZczBrU3JsR2x6OHBtQktvZGk0ZmRuSWg5TFpZZ1BzeXlPNTQtT0ZTRlJaNlJ0MWstMEZFeUdSRUxOQzA1d3lNMk40UWwyVlVMMlRPNnZBRnotS2tRT29nWi1DbUhJeGNVX2VHb21qekJOWUluX2dDa3RpaHd2c1V5eDNMbzNqT0ZTblljOTgxXzgwX0wxczBQMTJfY2hEODZvbXpUejB30gHDAUFVX3lxTFBmYmJqUmJHQkJ5NWt0SHRmWlltRzZEbWZaR0JGck0yM1Z2dHlHUkZuNzQxcWMxeWcxMTdJc1RrUFRzTWRBMTlfS19WcjFmTVJUR0U4UU1vTEFON0lGa1k3YUZ2Mk9EYVh5MWllS1pzTmh0SnhQQzZGeFJITmJJbmYtNWNQRndIaHZGLWxrU1cydmdLY2ZYek9oZ3NNM0U4NGZ2Uy1LRzVFNFVaUlVseHM4Z25zSzRVZmtxUXRwcEVWQlRROA?oc=5",
-     "source": "Crude Oil Prices Today | OilPrice.com",
-     "published": "2026-11-03"
-    },
-    {
-     "title": "Middle East Oil Markets Flash Signs of Abundance as Flows Rise",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMGpOVXZTVFhvMS1QSjdGLWVROThtRVFHOTNaQ24zU0V3bHN3N1QzSHJUVFhTSmFLdFpObGJhNkhwYWFpYUZPT2pHMEJpTERTNkc0OGpWbG9pcXFTMzNwaUo4Z2VWLXdYS3JNR3dvdlNlSEZPenpXNGo5WVo0U1VURmxwQkFmR1FCbktsSzY5ME11SlRlMTRKUVBuUEZIaS1JMkRnaGRNbkRDYUNRSUNTRTBoMA?oc=5",
-     "source": "Bloomberg",
-     "published": "2026-11-02"
-    },
-    {
-     "title": "SOMO cuts Basrah Medium and Heavy prices for Asia in December as Saudi Arabia also cuts",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE41cUFsQXAxeE5XdU1qQ1g0SVQzQlJiT3BQQ2hWVW9uak5aU0R4cXRxUVhVYkx4YV85b0xxaEswbDNyMF9QNTUyNDBLbnZINF9KZnB6QnZjc19pSUY3WmdtWTVycVR2eVlJd1BTSkNfaTF0bXc?oc=5",
-     "source": "Oil & Gas Middle East",
-     "published": "2026-11-10"
-    }
-   ],
-   "ai": true,
-   "status": "linked",
-   "summary": "같은 시기에 두바이유 시장에서 공급 여유 신호가 보였고, 중동산 원유 판매가격을 내린다는 소식도 함께 나왔어요.",
-   "reason": "[1]은 두바이 기준유가가 약세 구조(콘탱고)로 바뀌었다는 기사여서 지표와 직접 관련 있어 linked로 판단했고, [3] 중동 원유 공급 증가와 [5] 이라크·사우디의 아시아향 판매가격 인하는 같은 중동산 원유 가격 흐름을 다뤄 함께 골랐으며, 대만·필리핀 국내 연료가, 한국 수입물가, WTI·선물 시황 기사는 다른 지표이거나 일반 시황이라 뺐다.",
-   "ai_status": "linked"
-  },
-  {
-   "key": "미국|WTI|2026-11-01",
+   "key": "미국|WTI|2026-12-01",
    "country": "국제",
    "indicator": "WTI",
-   "date": "2026-11-01",
+   "date": "2026-12-01",
    "release_date": null,
-   "value": 90.43,
-   "prev": 101.38,
-   "diff": -10.8009,
+   "value": 83.22,
+   "prev": 90.43,
+   "diff": -7.973,
    "unit": "%",
    "basis": "prev",
    "provider": "구글 뉴스",
-   "checked_at": "2026-12-01",
+   "checked_at": "2027-01-01",
    "articles": [
     {
-     "title": "U.S. crude oil posts biggest monthly loss since March 2020",
-     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1Ed0lSVFh4Q21ZQ2xQVW5KWkdYcGVPaFNCSkdySWRHZk04SGNJY1V2VFhOMjh3LXVZREJmQjNZRVh4ZnZDd0w1OEpnUVkwUnNMaG8yS082THpWSjZEcm00Mk5WU3lDaUV0YUxhVlVZZVZHY0Q4aWk0M3d0Y9IBgAFBVV95cUxNYnFuOUJRYmQ0SWYyc0NydlN6S0NsUGt1ZmVoNUdOc2FtQzRzSWFfYjM1SDc2cTk2U2tFUC0yYi1HTm5IUnB3YWoyUDlzdGNfVGZnWGJIRXRUUW9RM1hJdkxza3M4bEdESnlGdzM5eS01anJRVWdqMWROZTdIUU9TZA?oc=5",
-     "source": "CNBC",
-     "published": "2026-11-30"
-    },
-    {
-     "title": "WTI Crude Sinks More Than 5% as Global Oil Glut Fears Grow",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSnYxaFp3anpBb2EzVFI1VTktenhoZGFKQ3pCVWhibVo0bkpxV0c0dVZGQ0podFVCYTBCTzFfRVZBY1JpTXhfTkNIeXdydzNyeDJwT2ZhTFljLTRqb3VqcmFhQlVXUUduY25vUFFNaVlHRUhiWTR0dUctbnFXdUJJZGFOdTlkVnJOR2lnOURzTHc2bS1UZ3Y1bzc5NFRSM29mTGdaanRfTUrSAa4BQVVfeXFMT1JWVzNDZXhUSTA3c1lxMkRlcWdTNlhoaGxMR0J1eDVkYlgycnFEZm1UbnU1VEpUdnNzamVxWmh2SmczMlZfV1R5QjBLWUhjN3p6ZGU1RmdhNGpKdHBPTlVCRVFJbkNiekxHQWF3Qi1yaXhFNHd1cW9KcUNiamRXVUdTY1c0NlZEaG5tTkVGQUtUUld0bjlQUlUzSEJzWGxZVkJWR1dRS3oxTDdULW5R?oc=5",
-     "source": "Crude Oil Prices Today | OilPrice.com",
-     "published": "2026-11-20"
-    },
-    {
-     "title": "Oil Prices Fall as Democrats Seize Control of U.S. Congress and Uncertainty Grows Over Iran Conflict – WTI Below $95, Brent Near $102",
-     "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQRFFGa2M5MXYxbGVzVkJ5VjJzcmNRMzQ4TS1PZm5Ia2tJUFoyRjZuUXJ3Wkd2akMtZzNTbkpkdndQRjl0R1R5WDIyNzhRODVzQ3JKenNSWjhlTmhVaktteDV3QmhaLTBDRHBXbEpPNENiYjk1bDViSDVMakd6eFRrTUM1MjNvRDJvdUFGT0FuMldmWFJ1WGNZOUU5RVR2NTRDWlVHVTFRRVM5SEg0WTJWVllGSDNOMFhRYUcxTktmUXBpamQwSng4RzJ6RGhIRG5oYkVtTlpncDRVWi1OUlZ2OXdPcENmc2g4MGpUb0VYTQ?oc=5",
+     "title": "CLOSING THE WEEK: Oil Prices Plunge on Iran Peace Hopes — WTI and Brent Lose More Than 7% for the Week",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPNzNjVmdWUF8wdU85SEhqbTYtMkw3RnAzRnR6cll2MzdvSjgyX25nX3llZ1c5cXNBY1czOFRTai1HZVllOW1sVGVUS0o5MzhUOVJMWDhMMlhfekNUWWFxQk82MVhXRHRqTTNQZDgzMjgxdHpjdjBqVzFxVTBxUzZvN3gxamxZUWtXS2VEbnhyME1WNEx6aFBHVGFqMGw0eVByNTNmTVoxVGNjTVVtU0xhQ24ydXQ1RGdwTkp1dUJKRzZ0aWxWRWxwbg?oc=5",
      "source": "EnergyNow.com",
-     "published": "2026-11-04"
+     "published": "2026-12-11"
+    },
+    {
+     "title": "Oil prices settle 3% lower after Trump rules out immediate military action against Iran",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSm03RGZUdlRybC1fcC0tMmJPMzc4eTBkN1o5NFFWMlpXUHZKdncxQXdCcDRXWldyM2NkNmJjMFVPcmVCU0hhV1B5N09FNTFlOFpZZWtDcVFVTElDRGx4WGVaajZwcFFhYld3VG92TEVWblFfM2xNMUw1VURsVVQyYTNBc2p1ZmViMHlFY0ZCbXMzajZuNl9fU0lPWlFwQzNJaVdFMzkwc2xxbEN3d0JYRGE5dw?oc=5",
+     "source": "Reuters",
+     "published": "2026-12-23"
+    },
+    {
+     "title": "Global Oil Prices Under Pressure Post-Holiday as WTI Crude Falls Below $80 Mark Again",
+     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPVUJGMG1xQXpyZjI0SWhjWXgzUFhndldULXEtWHFkMjd6dzdjajlMMy10ZEQ5ckw4bUZFaVRZcWFiWVdsNTJWUDlwSlRra0w5WWhwcDNVaGFKcmlIeDhuMW1PU3FyRmZwenZ0dkd3Yk1yTUJpOG0xUnprNHhuODJTdGloWm9hODlpXzRLT2pxM29ZQUxSemhSOVdMR2ptN2h0ZWtJcHBRT3NSNkdyNjNPY21hbHBubEQ5bkNZZnpuYUFSdUl0MWNTb0Z4SEw5LTY5ZktTVURRLXc0cEJwVWc?oc=5",
+     "source": "NewsBreak: Local News & Alerts",
+     "published": "2026-12-28"
     }
    ],
    "ai": true,
    "status": "linked",
-   "summary": "11월 WTI 평균값이 내려간 같은 시기에 공급 과잉 우려와 미국 원유 가격이 한 달 새 크게 내렸다는 보도가 함께 나왔어요.",
-   "reason": "세 기사 모두 기준 기간인 11월 안에 나왔고, WTI(미국 원유)의 월간 최대 낙폭, 5%가 넘는 급락, 95달러 아래로 떨어진 하락을 직접 다뤄서 이번 지표 하락과 잘 맞습니다. 다만 [4]는 6월 이후 첫 월간 하락이라고 해 [0]의 최대 낙폭 표현과 어긋나고 Brent 중심일 수 있어 뺐고, [2]와 [10]은 상승 기사, [7]과 [11]은 관련이 없는 기사라 뺐습니다.",
+   "summary": "같은 시기에 이란 평화 기대 소식과 함께 WTI가 80달러 아래로 내려갔다는 보도가 나왔어요.",
+   "reason": "기준 기간인 2026년 12월 안에 나온 기사 중 [2]·[7]·[8]은 WTI 가격 하락(주간 7% 넘는 하락, 3% 하락 마감, 80달러 아래로 하락)을 직접 다뤄 월평균 하락과 방향이 맞고, 12월 31일 5.7% 급등 기사 [6]과 연간 상승 기사 [3]은 방향이 반대여서 제외했습니다.",
    "ai_status": "linked"
   },
   {
@@ -138,6 +60,45 @@
    "summary": "",
    "reason": "프랑스 HICP를 다룬 후보가 없어서 고르지 않았어요. 다른 나라(이탈리아·독일)나 유로존 전체 물가, 환율 시황 기사뿐이고, 프랑스 기사인 [3]도 신용등급 전망 소식이라 물가와는 관계가 없어요.",
    "ai_status": "none"
+  },
+  {
+   "key": "독일|브렌트|2026-12-01",
+   "country": "국제",
+   "indicator": "브렌트",
+   "date": "2026-12-01",
+   "release_date": null,
+   "value": 92.29,
+   "prev": 95.04,
+   "diff": -2.8935,
+   "unit": "%",
+   "basis": "prev",
+   "provider": "구글 뉴스",
+   "checked_at": "2027-01-01",
+   "articles": [
+    {
+     "title": "Brent Buckles Under the Weight of 2027 Oversupply Fears",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQa1MtdUhERmlLSlJBb2lrWm11WEtUeFpBMVFmMjM3SW4yZTZfTnJ1SUFET2tvZ3lKVUhDZUtwYl9NQ1EyZ0dEa1RQc2VwT05EazJFVl96S0tvY1B5bXZDNDJrTjdMbUl2eFA2WTlVMG44UmJsX3ZwS2ZzTGo2UHBwSzllMnBHQWRNWjBlcExzc2N0WWpwdkNNSlNJaS1BUW_SAaQBQVVfeXFMTWFIWVFGNk9ONUlRODZETVJoQ2NHNHk5a09ycFVhSW93Ykw2M1NDU2hiODdHQ0EyN19uUm1waWRNNTZsdlFEdEg3cW01LTNGd1NaMnhsbkMtc3JhTjZlSkRmZXkyWXYtX3hKR3JIRVVRLUZYajdrd1dodklzSjF2UWNSWkZUSUtPcTUxdmhfbWhwanVNV05KUkNDdjRYaEJaSGNrYmE?oc=5",
+     "source": "Crude Oil Prices Today | OilPrice.com",
+     "published": "2026-12-15"
+    },
+    {
+     "title": "Brent Breaks Below $90 as the 2027 Demand Outlook Darkens",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdGc3djFTc21waEFFQkRxVnVfd3ZEWTY3VUh0SVNpUUF3MmJNRC1yN3ZJT3BIVk9JUkdpUlBCaVc5Q1JuUDh6TGRQbVJ1VDBNS3VSd2ZkcDUtTU9VNDZ5LVVacEpGYXVydS0xS3UwVkNQSzRtTkxzRDA3OWxJaDdmdkxfWm1MZDg0a0s5WGFwSnY3WEs4UEFpYWlWOHk4N1Y10gGmAUFVX3lxTE5KcjVHMUJBS002UnRYYk9kQVREd09GdURTYVpFME93ZEZWX1ExWkFVTXpOX3hqZ1A4X2ZFVWszSThOa0g5V2Z6c05ZT3N4YzRDWEtCNTZ1aV9XNnJpcy1yRERISzBPb1R3TGhXU3FPY1l0cDk0VEp3NlU3U2MyVW5vY0FXLUtBV0tZRjJodEVicVJVZUpXTkFMbnU4R0VjeUpxNS1pSXc?oc=5",
+     "source": "Crude Oil Prices Today | OilPrice.com",
+     "published": "2026-12-08"
+    },
+    {
+     "title": "Oil price falls to lowest since August on US-Iran war peace hopes",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA3blBPY2JDejRtNEVjUUIzLW55NmNtLWw0TlRXTlB5OGVteWpsbVNHWHBPZjBYbndxQW96TzRpYmdYR0ZIUXZvZXFUWjdGNDZGcDNOMVVWMWppelU?oc=5",
+     "source": "BBC",
+     "published": "2026-12-11"
+    }
+   ],
+   "ai": true,
+   "status": "linked",
+   "summary": "12월 브렌트유 평균값이 내렸고, 같은 달에 공급 과잉 우려와 미국·이란 평화 기대 속에 유가가 떨어졌다는 보도가 함께 나왔어요.",
+   "reason": "[1]·[11]은 기준 기간 중 브렌트유 하락을 직접 다뤘고, [0]은 같은 달 유가가 8월 이후 최저로 떨어졌다는 기사라 월평균 하락과 방향이 같습니다. 다만 월말 급등을 다룬 [4]·[7]처럼 반대 방향 기사도 있으니 참고해 주세요.",
+   "ai_status": "linked"
   },
   {
    "key": "미국|정책금리(상단)|2026-12-09",
@@ -176,6 +137,45 @@
    "status": "linked",
    "summary": "미국 정책금리 상단이 0.25%p 오른 날, 연준이 금리를 올렸다는 보도가 여러 곳에서 함께 나왔어요.",
    "reason": "발표일(2026-12-09)과 같은 날 나온 CBS, Al Jazeera, BBC 기사 제목이 미 연준의 금리 인상(CBS는 0.25%p 인상까지 명시)을 직접 다뤄 지표 변화와 분명히 맞습니다. 참고로 [1] PBS 기사는 날짜(12-08)가 발표일보다 앞서 있어 제외했어요.",
+   "ai_status": "linked"
+  },
+  {
+   "key": "한국|기준금리|2026-11-26",
+   "country": "한국",
+   "indicator": "기준금리",
+   "date": "2026-11-26",
+   "release_date": "2026-11-26",
+   "value": 3.25,
+   "prev": 3.0,
+   "diff": 0.25,
+   "unit": "%p",
+   "basis": "prev",
+   "provider": "구글 뉴스(한국어)",
+   "checked_at": "2027-01-01",
+   "articles": [
+    {
+     "title": "한국은행, 기준금리 0.25%p 인상…연 3.25%",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBLSVRMZ1VpWWpnTkYwLUl4ZHp4TThDZTI1T2FjSHdfOV9LNXRjM1Y4enY5LVE0SkFxS1pBY2ZKNmM5eWplcU9iWFRHTW9OSjk3dWdFaFpNeUd5ZEEzSlV2eGo1MVBHdw?oc=5",
+     "source": "KBS 뉴스",
+     "published": "2026-11-26"
+    },
+    {
+     "title": "한은, 기준금리 3.25%로 인상…내년 성장률 전망 4.1%로 상향",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9yd0t4V2dSVXYyYkNZWmpvMkdXMUZ1NW1UVDJyQlRIUzhYaTMxOGdKMmtlOXVZZHJvYS1oay1PSXdpTnZTY3d0ZlNUT1BOVU1nSlMySTNkZkxqQQ?oc=5",
+     "source": "한국경제",
+     "published": "2026-11-26"
+    },
+    {
+     "title": "한은 기준금리 인상, 성장률 전망 대폭 상향‥\"물가 안정 중점\"",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9sa0FmYTlGNGtYdVppaVdXTG16cC1SaEdudnoxVnVFaDB5Q0NTeGg1bWlDa3R1eXFUc29VMUpvOXJTWWx2ZEgtZy1zeE4xQmVXQlI1RXo4UUJCWm9ucWZrTFdzWEV5Y1NnWWVkN2JBUEo3QjQ3ZVlDMNIBeEFVX3lxTE1TU0J3WGdZbFpIdWxTYVVFeFdieFJoUm03QThGZkRJMHA1YllpdTFEMU9sLWZ2YndSeEF5TE81eEVKZmd0QkRtaldwVURFV1o5VXhQQWxFakg1cmc3d1lXOVB4VWt5M2JhdWw2THdiNC1xX3Y4enZYYQ?oc=5",
+     "source": "MBC 뉴스",
+     "published": "2026-11-26"
+    }
+   ],
+   "ai": true,
+   "status": "linked",
+   "summary": "발표일에 한국은행이 기준금리를 연 3.25%로 0.25%p 올렸다는 보도가 나왔고, 내년 성장률 전망을 높였다는 소식도 함께 나왔어요.",
+   "reason": "발표일(2026-11-26)에 나온 KBS·한국경제·MBC 기사 제목이 한은의 기준금리 0.25%p 인상(연 3.25%)을 직접 다루고 있어 지표 변화와 딱 맞습니다. 참고로 뉴닉 기사[8]는 날짜가 발표 전날(11-25)로 찍혀 있는데 내용은 인상 결과여서 날짜 표기를 확인해야 해 고르지 않았습니다.",
    "ai_status": "linked"
   }
  ],

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T20:58:05",
+  "generated_at": "2027-01-01T21:23:56",
   "indicators": [
     {
       "country": "미국",
@@ -15521,6 +15521,30 @@
       "indicator": "PCE 근원",
       "value": 3.4131,
       "release_date": "2026-12-23",
+      "freq": "월간"
+    },
+    {
+      "date": "2026-12-01",
+      "country": "미국",
+      "indicator": "WTI",
+      "value": 83.22,
+      "release_date": null,
+      "freq": "월간"
+    },
+    {
+      "date": "2026-12-01",
+      "country": "독일",
+      "indicator": "브렌트",
+      "value": 92.29,
+      "release_date": null,
+      "freq": "월간"
+    },
+    {
+      "date": "2026-12-01",
+      "country": "프랑스",
+      "indicator": "브렌트",
+      "value": 92.29,
+      "release_date": null,
       "freq": "월간"
     }
   ]

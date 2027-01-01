@@ -2,24 +2,6 @@
   "entries": [
     {
       "country": "미국",
-      "indicator": "WTI",
-      "date": "2026-10-01",
-      "added_date": "2026-11-01"
-    },
-    {
-      "country": "독일",
-      "indicator": "브렌트",
-      "date": "2026-10-01",
-      "added_date": "2026-11-01"
-    },
-    {
-      "country": "프랑스",
-      "indicator": "브렌트",
-      "date": "2026-10-01",
-      "added_date": "2026-11-01"
-    },
-    {
-      "country": "미국",
       "indicator": "국채10년",
       "date": "2026-10-01",
       "added_date": "2026-11-03"
@@ -329,6 +311,24 @@
       "indicator": "PCE 근원",
       "date": "2026-11-01",
       "added_date": "2026-12-23"
+    },
+    {
+      "country": "미국",
+      "indicator": "WTI",
+      "date": "2026-12-01",
+      "added_date": "2027-01-01"
+    },
+    {
+      "country": "독일",
+      "indicator": "브렌트",
+      "date": "2026-12-01",
+      "added_date": "2027-01-01"
+    },
+    {
+      "country": "프랑스",
+      "indicator": "브렌트",
+      "date": "2026-12-01",
+      "added_date": "2027-01-01"
     }
   ]
 }
